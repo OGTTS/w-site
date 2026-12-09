@@ -1,0 +1,15 @@
+{
+  "name": "donutbolt",
+  "version": "15.1.0",
+  "description": "DonutBolt — Official DonutSMP Originals, Live Crash, 5.5% Instant Rakeback & $10M Daily Race",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "backend": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}

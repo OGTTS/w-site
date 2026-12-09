@@ -1,0 +1,1450 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover">
+<meta name="theme-color" content="#0d1124" id="metaThemeColor">
+<meta name="application-name" content="DonutBolt">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DonutBolt">
+<meta name="description" content="Play 17 Official DonutBolt Originals on Mobile & PC — Live Crash, Roulette, Lava Hop, <8% Instant Rakeback & $10M Referral Vaults.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="donutbolt.com">
+<meta property="og:title" content="DonutBolt — Official DonutSMP Originals (donutbolt.com)">
+<meta property="og:description" content="Step onto the DonutSMP Bolt Promenade — 17 animated Originals, <8% Instant Rakeback, Provably Fair Backend & Live Support Desk.">
+<meta property="og:url" content="https://donutbolt.com">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="apple-touch-icon" href="/icon.svg">
+<title>DonutBolt — donutbolt.com · Official DonutSMP Originals</title>
+<link rel="preload" as="image" href="/art/hero_castle.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet"></noscript>
+<style>*,*:before,*:after{box-sizing:border-box;margin:0;padding:0}:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--font:"Plus Jakarta Sans","Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif;--disp:"Outfit","Plus Jakarta Sans","Trebuchet MS",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--line2:rgba(255,255,255,.13);--royal2:#54c8ff}html[data-theme=dark]{--bg:#121629;--bg2:#171c34;--surf:#1d2340;--surf2:#151a30;--panel:#232a4a;--panel2:#2b3359;--panel3:#353f6b;--line:rgba(255,255,255,.075);--bd:rgba(255,255,255,.11);--txt:#f4f7ff;--mut:#9aa5c4;--mut2:#6c7899;--acc:#4cc9ff;--acc-ink:#081b2e;--lime:#2bd980;--gold:#f6bd41;--cyan:#4cc9ff;--pink:#f43f5e;--grn:#2bd980;--red:#f04858;--topbar:#14192e;--shadow:0 16px 38px rgba(5,8,20,.48);--chess-light:#e2e8f0;--chess-dark:#475569}html[data-theme=light]{--bg:#eef2f9;--bg2:#ffffff;--surf:#ffffff;--surf2:#f4f7fc;--panel:#e9eef8;--panel2:#dce4f2;--panel3:#cbd6ea;--line:rgba(15,23,42,.09);--bd:rgba(15,23,42,.13);--txt:#0f172a;--mut:#475569;--mut2:#64748b;--acc:#0284c7;--acc-ink:#ffffff;--lime:#10b981;--gold:#d97706;--cyan:#0284c7;--pink:#e11d48;--grn:#059669;--red:#dc2626;--topbar:#ffffff;--line2:rgba(15,23,42,.16);--royal2:#0284c7;--shadow:0 12px 28px rgba(15,23,42,.08);--chess-light:#f1f5f9;--chess-dark:#334155}html[data-theme=amethyst]{--bg:#141026;--bg2:#1b1533;--surf:#221b40;--surf2:#17122c;--panel:#2a214d;--panel2:#34295e;--panel3:#413375;--line:rgba(255,255,255,.08);--bd:rgba(255,255,255,.11);--txt:#f5f3ff;--mut:#a59ec4;--mut2:#756d96;--acc:#a78bfa;--acc-ink:#140c2e;--lime:#34d399;--gold:#fbbf24;--cyan:#38bdf8;--pink:#f472b6;--grn:#34d399;--red:#f87171;--topbar:#17122b;--shadow:0 16px 36px rgba(0,0,0,.5);--chess-light:#ede9fe;--chess-dark:#5b21b6}html[data-theme=rose]{--bg:#18111b;--bg2:#211726;--surf:#291d2f;--surf2:#1c1420;--panel:#33243b;--panel2:#3f2d49;--panel3:#4e385b;--line:rgba(255,255,255,.08);--bd:rgba(255,255,255,.11);--txt:#fdf2f8;--mut:#bfa3b8;--mut2:#8c6f85;--acc:#f472b6;--acc-ink:#260818;--lime:#34d399;--gold:#fbbf24;--cyan:#38bdf8;--pink:#fb7185;--grn:#34d399;--red:#f43f5e;--topbar:#1d1421;--shadow:0 16px 36px rgba(0,0,0,.5);--chess-light:#fce7f3;--chess-dark:#831843}html[data-theme=emerald]{--bg:#0c1917;--bg2:#112320;--surf:#162d29;--surf2:#0e1e1b;--panel:#1c3934;--panel2:#234740;--panel3:#2c574f;--line:rgba(255,255,255,.08);--bd:rgba(255,255,255,.11);--txt:#ecfdf5;--mut:#92b8ae;--mut2:#618a80;--acc:#34d399;--acc-ink:#042419;--lime:#34d399;--gold:#fbbf24;--cyan:#2dd4bf;--pink:#fb7185;--grn:#34d399;--red:#f87171;--topbar:#0f201d;--shadow:0 16px 36px rgba(0,0,0,.5);--chess-light:#d1fae5;--chess-dark:#065f46}html{scroll-behavior:smooth;overflow-x:clip;max-width:100%}body{min-height:100dvh;max-width:100%;background:var(--bg);color:var(--txt);font-family:var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip;font-variant-numeric:tabular-nums}h1,h2,h3,.brand .word,.gcard-title,.win-pop-mult,.dlive-amt,.lvl-pill{font-family:var(--disp)}button,input,select{font:inherit;color:inherit;font-variant-numeric:tabular-nums}button{cursor:pointer;background:none;border:0;-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}code{font-family:var(--mono);font-size:.92em}[hidden]{display:none!important}.ui-ic{width:17px;height:17px;display:inline-block;vertical-align:middle;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.ui-ic.sm{width:14px;height:14px}.ui-ic.lg{width:21px;height:21px}@keyframes popIn{0%{transform:scale(.92);opacity:0}to{transform:scale(1);opacity:1}}@keyframes portalPop{0%{transform:translate(-50%,-50%) scale(.88);opacity:0}to{transform:translate(-50%,-50%) scale(1);opacity:1}}@keyframes gvEnter{0%{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes stageSwap{0%{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@keyframes cardRise{0%{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}@keyframes tileFlipIn{0%{transform:perspective(420px) rotateY(88deg) scale(.88);opacity:.3}to{transform:perspective(420px) rotateY(0) scale(1);opacity:1}}@keyframes moleSpring{0%{transform:translateY(42px) scale(.7);opacity:0}65%{transform:translateY(-5px) scale(1.06);opacity:1}to{transform:translateY(0) scale(1);opacity:1}}@keyframes screenShake{0%,to{transform:translate(0)}20%{transform:translate(-6px,4px)}40%{transform:translate(6px,-4px)}60%{transform:translate(-4px,-3px)}80%{transform:translate(4px,3px)}}@keyframes trailSpin{0%{transform:rotate(0)}to{transform:rotate(360deg)}}@keyframes winBannerIn{0%{transform:translate(-50%,-50%) scale(.68);opacity:0}65%{transform:translate(-50%,-50%) scale(1.05);opacity:1}to{transform:translate(-50%,-50%) scale(1);opacity:1}}@keyframes donutSpin{0%{transform:rotate(0) scale(.65);opacity:0}22%{transform:rotate(110deg) scale(1.05);opacity:1}80%{transform:rotate(330deg) scale(1);opacity:1}to{transform:rotate(420deg) scale(.88);opacity:0}}@keyframes clashLeft{0%{transform:translate(-28px) rotate(-14deg)}50%{transform:translate(12px) rotate(8deg)}to{transform:translate(0) rotate(0)}}@keyframes clashRight{0%{transform:translate(28px) rotate(14deg)}50%{transform:translate(-12px) rotate(-8deg)}to{transform:translate(0) scale(1)}}.topbar{position:sticky;top:0;z-index:70;width:100%;max-width:100%;background:var(--topbar);border-bottom:1px solid var(--line);padding-top:var(--sat)}.tb-in{max-width:1680px;width:100%;min-width:0;margin:auto;min-height:62px;padding:6px 12px;display:flex;align-items:center;gap:8px;overflow:hidden}.hambtn,.sqbtn{width:38px;height:38px;border-radius:10px;background:var(--surf);border:1px solid var(--line);display:grid;place-items:center;color:var(--mut);flex:none;position:relative;transition:background .15s,color .15s,transform .12s}.hambtn:hover,.sqbtn:hover{background:var(--panel);color:var(--txt);transform:translateY(-1px)}.sqbtn .nbadge,.bnav .nbadge{position:absolute;top:-4px;right:-4px;min-width:17px;height:17px;padding:0 4px;border-radius:99px;background:var(--red);color:#fff;font-size:10px;font-weight:800;display:grid;place-items:center}.navseg{display:none;min-width:0;flex:0 1 auto;overflow-x:auto;scrollbar-width:none;background:var(--surf2);border:1px solid var(--line);border-radius:11px;padding:3px;gap:2px}.navseg::-webkit-scrollbar{display:none}@media(min-width:980px){.navseg{display:inline-flex}}.navseg button{flex:none;padding:6px 10px;border-radius:8px;font-weight:700;font-size:12.5px;color:var(--mut);display:inline-flex;align-items:center;gap:6px;transition:all .15s;white-space:nowrap}@media(max-width:1380px){.navseg button{padding:6px 8px;font-size:11.8px;gap:5px}}.navseg button:hover{color:var(--txt)}.navseg button.sel{background:var(--panel);color:var(--txt)}.brand{display:inline-flex;align-items:center;gap:6px;flex:none;user-select:none}@media(max-width:979px){.brand{margin-right:auto}}@media(min-width:980px){.brand{margin-left:4px;margin-right:auto}}.brand .word{font-weight:800;font-size:19px;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:1px;color:var(--txt);white-space:nowrap}.brand .word .roy{color:var(--acc);margin-left:2px;font-weight:800}.brand svg{width:23px;height:23px;margin:0 1px;flex:none}.tb-right{display:flex;align-items:center;gap:6px;margin-left:auto;flex:none}@media(max-width:1460px){#lvlTopBtn,#topDomainLbl{display:none!important}}@media(max-width:1180px){#topSearchBtn,#fsTopBtn,#accName{display:none!important}}@media(max-width:740px){#themeBtn,#notifBellBtn,#chatBtnTop,#topStaffBtn,#accTopRole{display:none!important}}.moneybar{display:inline-flex;align-items:center;background:var(--surf2);border:1px solid var(--bd);border-radius:11px;padding:3px 4px 3px 10px;gap:8px;min-height:40px;position:relative;overflow:hidden;transition:transform .22s cubic-bezier(.22,1,.36,1),border-color .22s}.moneybar>*{position:relative;z-index:2}.moneybar .money-bal{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:14px;white-space:nowrap;font-family:var(--disp)}.moneybar .cur{width:20px;height:20px;border-radius:6px;background:#4cc9ff29;color:var(--acc);display:grid;place-items:center;font-size:12px;font-weight:800}.moneybar small{font-size:11px;font-weight:700;color:var(--mut);background:var(--surf);padding:2px 7px;border-radius:6px;display:none}@media(min-width:820px){.moneybar small{display:inline-block}}.moneybar .plusbtn{width:32px;height:32px;border-radius:8px;background:var(--acc);color:var(--acc-ink);font-weight:900;font-size:18px;display:grid;place-items:center;transition:transform .14s}.moneybar .plusbtn:hover{transform:scale(1.05)}.moneybar.deposit-hit{transform:scale(1.07);border-color:var(--grn)}.moneybar.tier-1b,.moneybar.tier-over1b{border-color:transparent;padding:4px 5px 4px 11px}.moneybar.tier-1b:before,.moneybar.tier-over1b:before{content:"";position:absolute;inset:-120%;z-index:0;background:conic-gradient(from 0deg,transparent 0deg,transparent 250deg,#f59e0b 295deg,#fef08a 345deg,#ffffff 360deg);animation:trailSpin 2.1s linear infinite}.moneybar.tier-over1b:before{background:conic-gradient(from 0deg,transparent 0deg,#ec4899 110deg,transparent 180deg,#38bdf8 275deg,#fde047 340deg,#ffffff 360deg);animation:trailSpin 1.55s linear infinite}.moneybar.tier-1b:after,.moneybar.tier-over1b:after{content:"";position:absolute;inset:2px;border-radius:9px;background:var(--surf2);z-index:1}.moneybar.tier-1b #topMoneyAmt{color:#fde047}.moneybar.tier-over1b #topMoneyAmt{color:#7dd3fc}.lvl-pill{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 11px;border-radius:10px;background:var(--surf);border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--txt);white-space:nowrap;flex:none;transition:border-color .15s,background .15s}.lvl-pill:hover{background:var(--panel);border-color:var(--gold)}.lvl-pill .lv-num{color:var(--gold);font-weight:800}.lvl-pill .lv-bar{width:38px;height:5px;border-radius:99px;background:var(--bg);overflow:hidden;flex:none}.lvl-pill .lv-bar i{display:block;height:100%;background:var(--acc);border-radius:99px;transition:width .3s ease}.staff-top-btn{height:38px;padding:0 11px;border-radius:10px;background:#f6bd4126;border:1px solid rgba(246,189,65,.5);color:var(--gold);font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;transition:all .15s}.staff-top-btn:hover{background:var(--gold);color:#171103}#trailCanvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:258}#donutLiveLayer{position:fixed;inset:0;pointer-events:none;z-index:260;overflow:hidden}#whaleFxLayer{position:fixed;inset:0;pointer-events:none;z-index:259;overflow:hidden}.dlive-portal{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:262;background:#181e36;border:1.5px solid var(--acc);border-radius:20px;padding:24px 32px;text-align:center;box-shadow:0 28px 70px #000000b8;animation:portalPop .24s cubic-bezier(.22,1,.36,1);min-width:290px}.dlive-kicker{font-size:10.5px;font-weight:800;letter-spacing:.1em;color:var(--acc);margin-bottom:10px}.dlive-donut{width:88px;height:88px;margin:0 auto 10px;display:block;animation:donutSpin 2.1s cubic-bezier(.22,1,.36,1) forwards}.dlive-amt{font-size:28px;font-weight:900;color:var(--grn);letter-spacing:-.02em}.dlive-sub{font-size:11.5px;color:var(--mut);margin-top:4px;font-weight:600}.dlive-coin{position:fixed;width:28px;height:28px;border-radius:50%;background:#f6bd41;border:2px solid #fef08a;color:#1c1200;font-weight:900;font-size:13px;display:grid;place-items:center;z-index:265;pointer-events:none}.whale-banner{position:fixed;top:74px;left:50%;transform:translate(-50%);z-index:261;padding:11px 22px;border-radius:12px;font-family:var(--disp);font-weight:800;font-size:14.5px;color:#fff;animation:popIn .28s ease;box-shadow:var(--shadow)}.whale-banner.exact1b{background:#302107;border:1.5px solid var(--gold);color:#fde047}.whale-banner.over1b{background:#122244;border:1.5px solid var(--acc);color:#bae6fd}.accgroup{display:inline-flex;align-items:center;background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:2px 7px;min-height:38px}.accbtn{display:inline-flex;align-items:center;gap:7px;padding:2px 3px}.accbtn .avwrap{width:27px;height:27px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:var(--panel);flex:none}.accbtn .avwrap svg{width:100%;height:100%;display:block}#accName{display:none;font-weight:700;font-size:12.5px;max-width:104px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}@media(min-width:1100px){#accName{display:block}}.chev{font-size:10px;color:var(--mut)}@media(max-width:430px){.tb-in{padding:6px 10px;gap:6px}.brand .word{font-size:16.5px}.brand svg{width:20px;height:20px}.moneybar{padding:2px 3px 2px 8px;gap:6px;min-height:36px}.moneybar .plusbtn{width:28px;height:28px;font-size:16px}.hambtn{width:34px;height:34px}}.mob-strip{display:flex;gap:6px;overflow-x:auto;padding:6px 12px 8px;border-top:1px solid var(--line);background:var(--topbar);scrollbar-width:none}.mob-strip::-webkit-scrollbar,.cats::-webkit-scrollbar,.gv-quickstrip::-webkit-scrollbar{display:none}@media(min-width:980px){.mob-strip{display:none}}.mob-pill{flex:none;min-height:32px;padding:0 11px;border-radius:8px;background:var(--surf);border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--mut);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.mob-pill.sel{background:var(--acc);color:var(--acc-ink);border-color:transparent;font-weight:800}.mob-pill.gold{border-color:#f6bd4166;color:var(--gold)}.layout{max-width:1680px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);min-height:calc(100vh - 63px)}@media(min-width:1120px){.layout{grid-template-columns:234px minmax(0,1fr) 316px}body.sb-collapsed .layout{grid-template-columns:0px minmax(0,1fr) 316px}body.chat-collapsed .layout{grid-template-columns:234px minmax(0,1fr) 0px}body.sb-collapsed.chat-collapsed .layout{grid-template-columns:0px minmax(0,1fr) 0px}}.drawer-scrim{position:fixed;inset:0;z-index:92;background:#060914b8}.sb-mob-head{display:none;align-items:center;justify-content:space-between;padding:4px 4px 10px;margin-bottom:6px;border-bottom:1px solid var(--line)}.sidebar{background:var(--bg2);border-right:1px solid var(--line);padding:12px 10px calc(24px + var(--sab));overflow-y:auto;overflow-x:hidden;transition:transform .24s cubic-bezier(.22,1,.36,1)}@media(min-width:1120px){.sidebar{position:sticky;top:63px;height:calc(100dvh - 117px);padding-bottom:18px}body.sb-collapsed .sidebar{padding:0;border:0;opacity:0;pointer-events:none}}@media(max-width:1119px){.sb-mob-head{display:flex}.sidebar{position:fixed;top:0;left:0;bottom:0;height:100dvh;width:min(284px,85vw);z-index:95;padding-top:calc(12px + var(--sat));padding-bottom:calc(68px + var(--sab));transform:translate(-105%);box-shadow:var(--shadow)}.sidebar.open{transform:translate(0)}}.snav{width:100%;min-height:38px;padding:0 11px;border-radius:9px;display:flex;align-items:center;gap:10px;font-weight:650;font-size:13px;color:var(--mut);margin-bottom:2px;transition:background .14s,color .14s}.snav:hover{background:var(--surf);color:var(--txt)}.snav.sel{background:var(--panel);color:var(--txt);font-weight:750}.snav .tag{margin-left:auto;font-size:10px;font-weight:800;padding:2px 6px;border-radius:6px;background:var(--panel);color:var(--gold);flex:none}.snav .tag.lime{background:#2bd98029;color:var(--grn)}.snav .tag.lock{background:#f0485826;color:var(--red)}.sdrop-btn{width:100%;min-height:40px;padding:0 11px;margin:8px 0 4px;border-radius:9px;background:var(--surf);border:1px solid var(--line);display:flex;align-items:center;gap:9px;font-weight:750;font-size:13px;color:var(--txt)}.sdrop-btn .darrow{margin-left:auto;transition:transform .2s ease;display:inline-grid;place-items:center;color:var(--mut)}.sdrop-btn[aria-expanded=false] .darrow{transform:rotate(-90deg)}.sdrop-list{overflow:hidden;display:flex;flex-direction:column;gap:1px;padding-left:4px;margin-bottom:6px;max-height:820px;transition:max-height .24s ease,opacity .18s ease}.sdrop-list.closed{max-height:0;opacity:0;margin-bottom:0;pointer-events:none}.shd{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mut2);padding:12px 10px 5px}#centerCol{padding:16px 14px calc(86px + var(--sab));min-width:0}@media(min-width:1120px){#centerCol{padding:20px 24px 82px}}.castle-hero{position:relative;border-radius:18px;overflow:hidden;min-height:285px;border:1px solid var(--bd);display:flex;align-items:center;background:#131836}@media(min-width:760px){.castle-hero{min-height:335px}}.castle-hero img.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 58%}.castle-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0f1ceb,#0b0f1c9e 38%,#0b0f1c1f 68%,#0b0f1c0d)}.hero-content{position:relative;z-index:2;padding:24px 22px;max-width:600px;color:#f8fafc}@media(min-width:760px){.hero-content{padding:30px 34px}}.hero-kicker{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:6px;background:#4cc9ff26;border:1px solid rgba(76,201,255,.35);color:#7dd3fc;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}.hero-content h1{font-size:clamp(26px,3.6vw,40px);line-height:1.08;font-weight:900;margin-top:10px;letter-spacing:-.02em}.hero-content h1 span{color:var(--acc)}.hero-content p{margin-top:9px;font-size:13.5px;line-height:1.55;color:#cbd5e1;max-width:500px}.hero-btns{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.btn{min-height:42px;padding:0 16px;border-radius:10px;font-weight:800;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:transform .12s,background .15s,opacity .15s}.btn:hover{transform:translateY(-1px)}.btn:active{transform:scale(.98)}.btn.sm{min-height:36px;padding:0 12px;font-size:12px;border-radius:8px}.btn.wide{width:100%}.btn-royal{background:var(--acc);color:var(--acc-ink);font-weight:800}.btn-lime{background:var(--panel2);border:1px solid var(--bd);color:var(--txt)}.btn-grn{background:var(--grn);color:#052212;font-weight:800}.btn-vio{background:var(--panel2);border:1px solid var(--bd);color:var(--txt)}.btn-ghost{background:var(--surf);border:1px solid var(--line);color:var(--txt)}.hero-glass{background:#232a4a;border:1px solid rgba(255,255,255,.16);color:#fff}.home-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px}.hcard{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:7px;transition:transform .16s,border-color .16s}.hcard:hover{border-color:var(--bd);transform:translateY(-2px)}.hcard .hk{font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}.hcard h3{font-size:16.5px;font-weight:800}.hcard p{font-size:12.5px;color:var(--mut);line-height:1.5;flex:1}.sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:24px 0 12px;flex-wrap:wrap}.sec-head h2{font-size:19px;font-weight:800;display:flex;align-items:center;gap:8px;letter-spacing:-.015em}.sec-head .morelink{font-size:12px;font-weight:700;color:var(--mut);padding:6px 12px;border-radius:8px;background:var(--surf);border:1px solid var(--line);transition:color .14s}.sec-head .morelink:hover{color:var(--txt)}.menu-dock{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.searchbox{flex:1;min-width:200px;display:flex;align-items:center;gap:8px;background:var(--surf2);border:1px solid var(--line);border-radius:9px;padding:0 12px;min-height:38px}.searchbox input{flex:1;background:none;border:0;outline:0;font-size:13px;color:var(--txt)}.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.cat{min-height:34px;padding:0 12px;border-radius:8px;background:var(--surf2);border:1px solid var(--line);font-weight:700;font-size:12px;color:var(--mut);white-space:nowrap;transition:all .14s}.cat:hover{color:var(--txt)}.cat.sel{background:var(--acc);color:var(--acc-ink);border-color:transparent;font-weight:800}.cat .cnt{font-size:10.5px;opacity:.75;margin-left:3px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}@media(min-width:600px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}@media(min-width:880px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}}@media(min-width:1280px){.grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:15px}}@media(min-width:1540px){.grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:15px}}.gcard{position:relative;aspect-ratio:3/4;border-radius:15px;overflow:hidden;background:#19203a;border:1.5px solid rgba(255,255,255,.09);cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;user-select:none;animation:cardRise .34s cubic-bezier(.22,1,.36,1) backwards;transition:transform .24s cubic-bezier(.19,1,.22,1),border-color .2s,box-shadow .24s}.gcard:hover{transform:translateY(-6px) scale(1.015);border-color:#ffffff52;box-shadow:0 18px 34px #05081699}.gcard:active{transform:translateY(-2px) scale(.985)}.gcard-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .42s cubic-bezier(.19,1,.22,1)}.gcard:hover .gcard-art{transform:scale(1.06)}.gcard-shade{position:absolute;inset:0;background:linear-gradient(180deg,#0a0d1a24,#0a0d1a00 38%,#0a0d1a8c 72%,#0a0d1aeb)}.gcard-top{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:5px;padding:9px 9px 0}.gcard-edge-pill,.edge-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 8px;border-radius:99px;background:#0f1426d1;color:#f1f5f9;font-size:10.5px;font-weight:800;letter-spacing:.01em;white-space:nowrap;flex-shrink:0}.gcard-edge-pill i,.edge-chip .qdot{width:13px;height:13px;border-radius:50%;border:1.3px solid rgba(255,255,255,.55);display:inline-grid;place-items:center;font-size:8.5px;font-weight:800;font-style:normal;opacity:.88}.g-pill,.badge-chip{padding:4px 7px;border-radius:7px;font-size:9.5px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;background:#0f1426d9;color:#fff;white-space:nowrap;flex-shrink:0}.g-pill.new,.badge-chip.new{background:#1e293b;color:#4cc9ff;border:1px solid rgba(76,201,255,.35)}.g-pill.hot,.badge-chip.live{background:#e11d48;color:#fff}.g-pill.lock,.badge-chip.lock{background:#2a1f08;border:1px solid var(--gold);color:var(--gold)}.favbtn{width:25px;height:25px;border-radius:50%;background:#0f1426c2;flex-shrink:0;color:#ffffffc2;display:grid;place-items:center;opacity:0;transition:opacity .16s,color .16s,transform .14s}.gcard:hover .favbtn,.favbtn.on{opacity:1}.favbtn.on{color:#fb7185}.favbtn:hover{transform:scale(1.12)}.gcard-body{position:relative;z-index:3;padding:12px 10px;margin-top:auto;text-align:left;color:#fff}.gcard-title{font-family:var(--disp);font-size:15px;font-weight:900;line-height:1.15;letter-spacing:-.01em;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.85);min-width:0}.gcard-sub,.gcard-brand{margin-top:3px;font-size:11px;font-weight:700;color:#e2e8f0d9;letter-spacing:.01em}.gcard.locked-card .gcard-art{filter:grayscale(.45) brightness(.65)}.arena-lock-vault{border-radius:18px;padding:30px 22px;text-align:center;background:var(--surf);border:1px solid var(--bd);margin-bottom:20px}.arena-lock-icon{width:56px;height:56px;margin:0 auto 12px;border-radius:14px;background:#f6bd411f;border:1px solid rgba(246,189,65,.4);color:var(--gold);display:grid;place-items:center}.chatpanel{background:var(--bg2);border-left:1px solid var(--line);display:flex;flex-direction:column;height:calc(100dvh - 117px);position:sticky;top:63px}@media(min-width:1120px){body.chat-collapsed .chatpanel{display:none}}@media(max-width:1119px){.chatpanel{position:fixed;top:0;right:0;bottom:0;height:100dvh;width:min(390px,100vw);z-index:96;padding-top:var(--sat);padding-bottom:var(--sab);transform:translate(105%);visibility:hidden;pointer-events:none;transition:transform .24s cubic-bezier(.22,1,.36,1),visibility .24s;box-shadow:var(--shadow)}.chatpanel.open{transform:translate(0);visibility:visible;pointer-events:auto}}.ch-top{padding:10px 12px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px}.ch-top .ch-title{font-weight:800;font-size:13.5px}.ch-online{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;color:var(--mut)}.ch-online .dot{width:7px;height:7px;border-radius:50%;background:var(--grn)}.ch-mini{padding:5px 9px;border-radius:7px;background:var(--surf);border:1px solid var(--line);font-size:11px;font-weight:700;color:var(--mut);transition:color .14s,background .14s}.ch-mini:hover{color:var(--txt);background:var(--panel)}.rain-wrap{padding:10px 10px 4px}.rain-card{background:var(--surf);border:1px solid var(--bd);border-radius:12px;padding:11px}.rain-hd{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}.rain-pot{font-size:17px;font-weight:800;color:var(--gold);font-family:var(--disp)}.rain-sub{font-size:11px;color:var(--mut);margin-top:2px}.rain-bar{height:4px;border-radius:99px;background:var(--surf2);overflow:hidden;margin:8px 0}.rain-bar i{display:block;height:100%;background:var(--acc);width:60%}.rain-meta{display:flex;justify-content:space-between;font-size:11px;font-weight:700;color:var(--mut);margin-bottom:8px}.rain-btns{display:flex;gap:6px}.rain-btns .joinbtn{flex:1;min-height:34px;border-radius:8px;background:var(--acc);color:var(--acc-ink);font-weight:800;font-size:12px}.rain-btns .joinbtn.joined{background:#2bd98029;color:var(--grn);border:1px solid var(--grn)}.rain-btns .tiprain{min-height:34px;padding:0 10px;border-radius:8px;background:var(--panel);border:1px solid var(--line);font-weight:700;font-size:11.5px}.rain-toggle{display:block;margin:5px auto 0;padding:2px 10px;border-radius:99px;background:var(--surf);border:1px solid var(--line);font-size:10px;font-weight:700;color:var(--mut)}.chat-msgs{flex:1;overflow-y:auto;padding:8px 11px;display:flex;flex-direction:column;gap:6px;font-size:12.5px;scroll-behavior:smooth}.cmsg{line-height:1.42;word-break:break-word;padding:3px 2px}.cmsg .lvl{display:inline-flex;align-items:center;padding:1px 5px;border-radius:5px;background:var(--surf);border:1px solid var(--line);font-size:10px;font-weight:750;color:var(--gold);margin-right:5px}.cmsg .who{font-weight:750;color:var(--txt)}.cmsg.sys{padding:7px 9px;border-radius:8px;background:var(--surf);border-left:2.5px solid var(--acc);font-size:11.5px;color:var(--mut)}.chat-form{padding:9px;border-top:1px solid var(--line);display:flex;gap:6px}.chat-form input{flex:1;min-width:0;min-height:38px;border-radius:9px;background:var(--surf);border:1px solid var(--line);padding:0 11px;font-size:12.5px;color:var(--txt);outline:0}.chat-form button{width:38px;height:38px;border-radius:9px;background:var(--acc);color:var(--acc-ink);font-weight:800;display:grid;place-items:center}.home-footer{margin-top:38px;padding:28px 4px 14px;border-top:1px solid var(--line)}.ft-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}@media(min-width:720px){.ft-cols{grid-template-columns:repeat(4,minmax(0,1fr))}}.ft-col h4{font-size:13px;font-weight:800;margin-bottom:10px;color:var(--txt)}.ft-col button{display:block;padding:4px 0;font-size:12.5px;color:var(--mut);font-weight:600;text-align:left}.ft-col button:hover{color:var(--txt)}.ft-bottom{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:11.5px;color:var(--mut)}.ft-cookie{margin-top:10px;font-size:11.5px;color:var(--mut);text-decoration:underline}.bnav{position:fixed;left:0;right:0;bottom:0;z-index:90;transform:translateZ(0);-webkit-transform:translateZ(0);background:var(--topbar);border-top:1.5px solid rgba(76,201,255,.22);box-shadow:0 -8px 24px #0408147a;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));padding:4px 3px calc(6px + var(--sab))}@media(min-width:1120px){.bnav{min-height:54px;padding:5px max(16px,calc(50vw - 520px));gap:6px;align-items:center}}@media(max-width:540px){.topbar #fsTopBtn{display:none}}.bnav button{position:relative;min-width:0;min-height:48px;padding:3px 2px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10px;font-weight:800;letter-spacing:-.01em;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .15s,color .15s}@media(max-width:380px){.bnav button{font-size:9px;padding:2px 1px}}@media(min-width:1120px){.bnav button{min-height:42px;flex-direction:row;gap:7px;padding:0 10px;font-size:12.5px;font-weight:750}}.bnav button:hover{color:var(--txt);background:var(--surf)}.bnav button.sel{color:var(--acc);background:#4cc9ff1f}.bnav .bnav-ic{position:relative;display:inline-grid;place-items:center;flex:none}body.immersive-fs .bnav{display:none!important}#gameView{position:fixed;inset:63px 0 54px;z-index:65;background:var(--bg);overflow-y:auto;display:flex;flex-direction:column;scroll-behavior:smooth}@media(max-width:1119px){#gameView:not(.stage-fs){top:62px;bottom:calc(60px + var(--sab));z-index:74}}#gameView.gv-anim{animation:gvEnter .28s cubic-bezier(.19,1,.22,1)}.gv-stage.swap-anim{animation:stageSwap .24s cubic-bezier(.19,1,.22,1)}.gv-top{position:sticky;top:0;z-index:6;background:var(--topbar);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.gv-back{min-height:36px;padding:0 12px;border-radius:8px;background:var(--surf);border:1px solid var(--line);font-weight:750;font-size:12.5px;display:inline-flex;align-items:center;gap:6px;transition:background .14s}.gv-back:hover{background:var(--panel)}.gv-badge{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:var(--surf);border:1px solid var(--line);color:var(--acc);flex:none}.gv-titlewrap{min-width:0;flex:1}.gv-bals{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:nowrap}@media(max-width:480px){.gv-bals #gvLvlBtn{display:none}.gv-top{padding:8px 10px;gap:7px}}.gv-quickstrip{background:var(--bg2);border-bottom:1px solid var(--line);padding:7px 14px;display:flex;align-items:center;gap:7px;overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth}.gv-qchip{flex:none;height:32px;padding:0 12px;border-radius:8px;background:var(--surf);border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--mut);display:inline-flex;align-items:center;gap:6px;white-space:nowrap;transition:all .15s}.gv-qchip:hover{color:var(--txt);background:var(--panel);transform:translateY(-1px)}.gv-qchip.sel{background:var(--acc);color:var(--acc-ink);border-color:transparent;font-weight:800}.gv-layout{flex:1;width:100%;max-width:1440px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);padding:12px;gap:12px}@media(min-width:940px){.gv-layout{grid-template-columns:332px minmax(0,1fr);padding:16px 20px;gap:0;align-items:stretch}}@media(max-width:939px){.gv-stage{order:-1}}.gv-controls{background:var(--bg2);border:1px solid var(--bd);border-radius:14px;padding:16px;display:flex;flex-direction:column;min-width:0}@media(min-width:940px){.gv-controls{border-radius:16px 0 0 16px;border-right:0}}.gv-stage{position:relative;background-color:var(--surf2);background-image:radial-gradient(rgba(255,255,255,.04) 1px,transparent 1px);background-size:22px 22px;border:1px solid var(--bd);border-radius:14px;padding:24px 16px;min-height:470px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;overflow:hidden;min-width:0}@media(min-width:940px){.gv-stage{border-radius:0 16px 16px 0;min-height:570px}}.gv-stage.shake{animation:screenShake .36s ease}.stage-win-pop{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:30;background:#142138;border:2.5px solid var(--grn);border-radius:20px;padding:20px 34px;text-align:center;pointer-events:none;box-shadow:0 24px 60px #000000bd,0 0 0 6px #22c55e29;animation:winBannerIn .32s cubic-bezier(.22,1,.36,1);min-width:240px;transition:opacity .24s ease,transform .24s ease}.stage-win-pop.fade-out{opacity:0;transform:translate(-50%,-54%) scale(.94)}.stage-win-card{position:relative}.stage-win-kicker{font-size:11px;font-weight:800;color:#93c5fd;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}.stage-win-mult,.stage-win-pop .win-pop-mult{font-family:var(--disp);font-size:46px;font-weight:900;line-height:1.05;color:var(--grn);letter-spacing:-.02em}.stage-win-div,.stage-win-pop .win-pop-sep{width:54px;height:3px;border-radius:99px;background:#22c55e61;margin:10px auto}.stage-win-amt,.stage-win-pop .win-pop-amt{font-family:var(--disp);font-size:19px;font-weight:800;color:#fff;white-space:nowrap}.stage-burst-dot{position:absolute;top:50%;left:50%;width:9px;height:9px;border-radius:2px;pointer-events:none;z-index:29}.gv-controls .betbox{display:flex;flex-direction:column;align-items:stretch;gap:7px;background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}.betlbl{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px;font-weight:700;color:var(--mut);flex-wrap:wrap}.betrow{display:flex;align-items:center;gap:5px;background:var(--bg);border:1px solid var(--bd);border-radius:9px;padding:4px 6px 4px 10px}.betrow:focus-within{border-color:var(--acc)}.betrow input{flex:1;width:0;min-width:0;background:none;border:0;outline:0;color:var(--txt);min-height:34px;font-size:14.5px;font-weight:800;padding:0 4px}.qbtn{height:28px;padding:0 8px;border-radius:6px;background:var(--panel);border:1px solid var(--line);font-size:11px;font-weight:750;color:var(--mut);flex:none;transition:background .12s,color .12s}.qbtn:hover{background:var(--panel2);color:var(--txt)}.diff-seg{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.diff-seg button{height:34px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:11.5px;font-weight:800;color:var(--mut);transition:all .14s;white-space:nowrap;padding:0 4px}.diff-seg button:hover{color:var(--txt)}.diff-seg button.sel{background:var(--acc);color:var(--acc-ink);border-color:transparent}.playbtn{width:100%;min-height:48px;border-radius:11px;background:var(--grn);color:#042211;font-family:var(--disp);font-weight:800;font-size:15.5px;margin-top:2px;transition:transform .12s,filter .14s}.playbtn:hover:not([disabled]){filter:brightness(1.06);transform:translateY(-1px)}.playbtn:active:not([disabled]){transform:scale(.985)}.playbtn.cashbtn{background:var(--gold);color:#1a1102}.playbtn.queued{background:var(--acc);color:var(--acc-ink)}.playbtn[disabled]{opacity:.48;pointer-events:none}.gstat{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 11px;border-radius:9px;background:var(--surf);border:1px solid var(--line);font-size:12px;color:var(--mut);margin-top:8px}.gstat b{color:var(--txt);font-weight:800;text-align:right}.stage-hud{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;width:100%;max-width:780px}.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:8px;background:var(--surf);border:1px solid var(--line);font-size:11.5px;font-weight:750;white-space:nowrap}.overlay{position:fixed;inset:0;z-index:120;background:#070a16c7;display:grid;place-items:center;padding:14px;overflow-y:auto}.sheet{width:100%;max-width:500px;background:#212744;border:1px solid rgba(255,255,255,.11);border-radius:16px;padding:22px;box-shadow:0 28px 68px #0000009e;max-height:calc(100dvh - 28px);overflow-y:auto;animation:popIn .2s cubic-bezier(.22,1,.36,1)}.sheet h2{font-family:var(--disp);font-size:20px;font-weight:800;letter-spacing:-.01em}.sheet .sub2{font-size:12.5px;color:var(--mut);line-height:1.5;margin-top:5px}.wal-sheet{max-width:530px;background:#232947;border:1px solid rgba(255,255,255,.12);padding:22px 24px}.wal-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}.wal-title{display:inline-flex;align-items:center;gap:10px;font-family:var(--disp);font-size:21px;font-weight:800;color:#fff}.wal-head-right{display:flex;align-items:center;gap:8px}.wal-tx-btn{height:36px;padding:0 13px;border-radius:9px;background:#323a61;border:1px solid rgba(255,255,255,.1);color:#e2e8f0;font-size:12.5px;font-weight:700;display:inline-flex;align-items:center;gap:7px;transition:background .14s}.wal-tx-btn:hover,.wal-tx-btn.active{background:#3e4875;color:#fff}.wal-close{width:36px;height:36px;border-radius:9px;background:#323a61;border:1px solid rgba(255,255,255,.1);color:#cbd5e1;display:grid;place-items:center;font-size:15px;font-weight:700}.wal-close:hover{background:#3e4875;color:#fff}.wal-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:#2d3559;border:1px solid rgba(255,255,255,.09);border-radius:11px;padding:5px;margin-bottom:18px}.wal-seg button{height:40px;border-radius:8px;font-size:13.5px;font-weight:750;color:#cbd5e1;transition:all .16s}.wal-seg button:hover{color:#fff}.wal-seg button.sel{background:#52cbff;color:#081c30;font-weight:800}.wal-back-row{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#cbd5e1;margin-bottom:12px;opacity:.9}.wal-back-row:hover{color:#fff}.wal-info-acc{background:#2c3457;border:1px solid rgba(255,255,255,.1);border-radius:10px;margin-bottom:18px;overflow:hidden}.wal-info-btn{width:100%;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;font-weight:700;color:#f1f5f9;text-align:left}.wal-info-body{padding:10px 14px 13px;font-size:12px;line-height:1.55;color:#b4c0df;border-top:1px solid rgba(255,255,255,.07)}.wal-lbl-row{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:700;color:#dce4f7;margin-bottom:8px}.wal-lbl-row span:last-child{color:#b4c0df;font-weight:600;font-size:12px}.wal-in-box{display:flex;align-items:center;gap:10px;background:#2c3457;border:1px solid rgba(255,255,255,.13);border-radius:10px;padding:0 14px;min-height:52px;margin-bottom:14px;transition:border-color .15s}.wal-in-box:focus-within{border-color:#52cbff}.wal-cur-ic{color:#52cbff;font-weight:900;font-size:18px;font-family:var(--disp);flex:none}.wal-in-box input{flex:1;width:0;min-width:0;background:none;border:0;outline:0;color:#fff;font-size:17px;font-weight:800;font-family:var(--disp)}.wal-in-box input[readonly]{opacity:.92;cursor:default}.wal-lock-btn{color:#9aa5c4;padding:6px;border-radius:7px;display:grid;place-items:center}.wal-lock-btn:hover{color:#fff;background:#ffffff14}.wal-presets{display:flex;gap:6px;flex-wrap:wrap;margin:-6px 0 16px}.wal-presets button{height:29px;padding:0 11px;border-radius:7px;background:#2c3457;border:1px solid rgba(255,255,255,.1);font-size:11.5px;font-weight:750;color:#cbd5e1;transition:all .14s}.wal-presets button:hover{border-color:#52cbff;color:#52cbff}.wal-rules{font-size:12.5px;line-height:1.65;color:#cbd5e1;margin:4px 0 18px;display:grid;gap:6px}.wal-cta{width:100%;min-height:50px;border-radius:10px;background:#49b6ff;color:#fff;font-family:var(--disp);font-size:15.5px;font-weight:800;letter-spacing:.01em;transition:filter .15s,transform .12s}.wal-cta:hover{filter:brightness(1.07);transform:translateY(-1px)}.wal-cta:active{transform:scale(.99)}.wal-demo-bar{margin-top:10px;padding:11px 13px;border-radius:10px;background:#2bd9801a;border:1px solid rgba(43,217,128,.32);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.crash-live-grid{display:grid;grid-template-columns:1fr;gap:12px;width:100%;max-width:880px}@media(min-width:1140px){.crash-live-grid{grid-template-columns:minmax(0,1fr) 220px}}.crash-riders-box{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:11px;display:flex;flex-direction:column;gap:6px;max-height:390px;overflow-y:auto}.rider-row{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:6px 8px;border-radius:8px;background:var(--surf);font-size:11.5px}.rider-row.cashed{border-left:2.5px solid var(--grn);background:#2bd98017}.rider-row .r-mult{font-weight:800;color:var(--grn)}.fortress-scene{position:relative;width:100%;max-width:740px;display:flex;align-items:flex-end;justify-content:center;gap:14px;padding:14px 6px 8px}.side-watchtower{display:none;flex:none;width:90px;opacity:.92}@media(min-width:700px){.side-watchtower{display:block}}.side-watchtower svg{width:100%;height:auto;display:block}.stone-keep-wrap{flex:1;max-width:520px;background:#161a29;border:2px solid #2e3650;border-radius:12px 12px 6px 6px;padding:14px 12px 12px;box-shadow:0 18px 40px #0000008c;position:relative}.keep-battlements{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:-22px -6px 10px}.merlon{height:14px;background:#262e45;border:1.5px solid #394463;border-radius:3px 3px 0 0;display:block}.merlon:nth-child(2n){opacity:0}#twGrid{display:flex;flex-direction:column;gap:6px}.tower-floor-row{display:grid;grid-template-columns:34px minmax(0,1fr) 56px;gap:8px;align-items:center;opacity:.58;transition:opacity .18s,transform .18s}.tower-floor-row.active-floor,.tower-floor-row.cleared-floor{opacity:1}.floor-lbl{font-family:var(--mono);font-size:11.5px;font-weight:800;color:var(--mut);text-align:left;white-space:nowrap}.tower-floor-row.active-floor .floor-lbl{color:#fff}.floor-mult{font-family:var(--mono);font-size:11.5px;font-weight:800;color:var(--mut);text-align:right;white-space:nowrap}.tower-floor-row.active-floor .floor-mult{color:var(--gold)}.tower-blocks{display:grid;gap:7px}.stone-cell{height:52px;border-radius:7px;position:relative;overflow:hidden;background-color:#283044;background-image:repeating-linear-gradient(90deg,transparent 0 28px,rgba(0,0,0,.2) 28px 30px);border:2px solid #3b4663;box-shadow:0 3px #111522;display:grid;place-items:center;transition:transform .14s cubic-bezier(.22,1,.36,1),border-color .14s,background-color .14s}.tower-floor-row.active-floor .stone-cell{border-color:#eab308;background-color:#313b54;cursor:pointer}.tower-floor-row.active-floor .stone-cell:hover{transform:translateY(-3px);border-color:#fde047;background-color:#3a4663}.stone-cell.safe-ladder{background-color:#1a3329;border-color:var(--grn);box-shadow:0 3px #0c2118;animation:tileFlipIn .26s ease}.stone-cell.hit-tnt{background-color:#45161c;border-color:var(--red);animation:popIn .22s ease}.stone-cell.dim-reveal{opacity:.26}.moles-meadow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;width:min(410px,92vw);padding:18px;border-radius:16px;background:#13261d;border:1.5px solid rgba(43,217,128,.24)}.mole-hole{aspect-ratio:1/.92;border-radius:14px;position:relative;background:radial-gradient(ellipse at 50% 74%,#1a110a,#2d1e12 50%,#1b3828 78%);border:1.5px solid rgba(255,255,255,.1);box-shadow:inset 0 -8px 14px #0000008c,0 4px #09130e;display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer;transition:transform .14s,border-color .14s}.mole-hole:hover:not([disabled]){transform:translateY(-3px);border-color:var(--gold)}.mole-hole[disabled]{cursor:default}.mole-hole.safe{border-color:var(--grn);background:radial-gradient(ellipse at 50% 72%,#122b1e,#183d2a)}.mole-hole.bomb{border-color:var(--red);background:radial-gradient(ellipse at 50% 72%,#451419,#260c0f)}.mole-hole.dim{opacity:.32}.mole-pop{position:relative;z-index:2;animation:moleSpring .32s cubic-bezier(.22,1,.36,1)}.turf-rim{position:absolute;bottom:6px;left:13%;right:13%;height:18%;border-radius:50%;background:#120b06;border-bottom:2px solid #2b5438;pointer-events:none}.hilo-stage{display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;max-width:580px}.hilo-table{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;width:100%;perspective:800px}.hilo-card{width:140px;height:196px;border-radius:14px;background:#fff;color:#0f172a;padding:12px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 16px 36px #00000080;user-select:none}.hilo-card.flip-in{animation:tileFlipIn .32s cubic-bezier(.22,1,.36,1)}.hilo-card.red{color:#dc2626}.hilo-card .corner{font-family:var(--disp);font-size:22px;font-weight:900;line-height:1;display:flex;flex-direction:column;align-items:center;align-self:flex-start;gap:2px}.hilo-card .corner.bot{align-self:flex-end;transform:rotate(180deg)}.hilo-card .center-suit{align-self:center;display:grid;place-items:center}.hilo-actions{display:flex;flex-direction:column;gap:10px;min-width:225px}.hilo-choice{padding:13px 16px;border-radius:12px;background:var(--panel);border:1.5px solid var(--bd);display:flex;flex-direction:column;align-items:flex-start;gap:4px;transition:all .15s}.hilo-choice.hi:hover:not([disabled]){border-color:var(--grn);transform:translateY(-2px)}.hilo-choice.lo:hover:not([disabled]){border-color:var(--acc);transform:translateY(-2px)}.hilo-choice[disabled]{opacity:.4;pointer-events:none}.hilo-choice .lbl{font-size:14px;font-weight:800;color:var(--txt)}.hilo-choice .odd{font-size:12px;font-weight:750;color:var(--gold)}.hilo-history{display:flex;gap:7px;overflow-x:auto;max-width:100%;padding:6px 4px;min-height:72px;align-items:center;scroll-behavior:smooth}.hilo-mini{flex:none;width:44px;height:62px;border-radius:7px;background:#f8fafc;color:#0f172a;font-weight:800;font-size:13px;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:popIn .2s ease}.hilo-mini.red{color:#dc2626}.mines-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;width:min(420px,90vw);aspect-ratio:1;perspective:700px}.mine-tile{aspect-ratio:1;border-radius:11px;background:#202744;border:1.5px solid rgba(255,255,255,.11);box-shadow:0 4px #101426;display:grid;place-items:center;min-height:46px;cursor:pointer;transition:transform .14s,background .14s,border-color .14s}.mine-tile:hover:not([disabled]){transform:translateY(-3px);background:#293257;border-color:var(--acc)}.mine-tile.safe{background:#123528;border-color:var(--grn);animation:tileFlipIn .28s ease}.mine-tile.bomb{background:#42161d;border-color:var(--red);animation:tileFlipIn .28s ease}.mine-tile.dim{opacity:.32}.chess-board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr));width:min(452px,92vw);height:min(452px,92vw);border:3px solid var(--bd);border-radius:10px;overflow:hidden;box-shadow:var(--shadow)}.chess-sq{display:grid;place-items:center;width:100%;height:100%;position:relative;user-select:none;padding:0;overflow:hidden}.chess-sq.light{background:var(--chess-light)}.chess-sq.dark{background:var(--chess-dark)}.chess-sq.sel{background:#fde047!important}.chess-sq.legal:after{content:"";position:absolute;width:28%;height:28%;border-radius:50%;background:#10b981c7;z-index:3}.chess-sq svg{width:82%;height:82%;display:block;z-index:2;transition:transform .15s}.pfgrid{display:grid;gap:14px;grid-template-columns:1fr}@media(min-width:860px){.pfgrid{grid-template-columns:1fr 1fr}}.pfcard{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:18px}.pfcard h3{font-size:16px;font-weight:800;margin-bottom:8px}.pfrow{margin-top:11px}.pfrow label{display:block;font-size:11px;font-weight:750;color:var(--mut);text-transform:uppercase;margin-bottom:5px}.pfrow input,.pfrow select{width:100%;min-height:40px;border-radius:9px;border:1px solid var(--bd);background:var(--surf2);color:var(--txt);padding:0 11px;font-size:12.5px}.pfresult{margin-top:12px;padding:12px;border-radius:9px;font-size:12px;line-height:1.55;word-break:break-all;background:var(--surf2);border:1px solid var(--line);white-space:pre-line}.mode-tabs{display:flex;background:var(--surf2);border:1px solid var(--line);border-radius:9px;padding:3px;gap:3px}.mode-tabs button{flex:1;min-height:36px;border-radius:7px;font-weight:750;font-size:12.5px;color:var(--mut)}.mode-tabs button.sel{background:var(--acc);color:var(--acc-ink);font-weight:800}.agewrap{text-align:center;max-width:420px}.agebadge{width:64px;height:64px;border-radius:14px;margin:0 auto 12px;background:#4cc9ff24;border:1.5px solid var(--acc);color:var(--acc);display:grid;place-items:center;font-family:var(--disp);font-weight:900;font-size:22px}.field{margin-top:12px}.field label{display:flex;justify-content:space-between;font-size:11px;font-weight:750;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);margin-bottom:5px}.field input,.field select{width:100%;min-height:42px;border-radius:9px;border:1px solid var(--bd);background:var(--surf2);color:var(--txt);padding:0 12px;font-size:14px;font-weight:750;outline:0}.hint{font-size:11.5px;color:var(--mut);margin-top:5px;min-height:15px}.actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}.minirow{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.minirow .btn{flex:1}.bigcmd{margin-top:12px;background:#1b203a;border:1px solid var(--bd);border-radius:11px;padding:12px}.bigcmd .lbl{font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--acc)}.cmdrow{display:flex;align-items:center;gap:8px;margin-top:6px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 11px}.cmdrow code{flex:1;font-size:13.5px;font-weight:800;color:var(--grn);word-break:break-all}.copybtn{padding:6px 11px;border-radius:7px;background:var(--panel);font-weight:750;font-size:11.5px}.secttl{margin:14px 0 7px;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}.idrow{display:flex;align-items:center;gap:11px;padding:11px;background:var(--surf);border:1px solid var(--line);border-radius:11px}.acc-avbig{width:46px;height:46px;border-radius:12px;background:var(--panel);border:1px solid var(--bd);display:grid;place-items:center;overflow:hidden;flex:none}.acc-avbig svg{width:100%;height:100%;display:block}.rolebadge{padding:3px 8px;border-radius:6px;font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}.rolebadge.owner{background:var(--gold);color:#171103}.rolebadge.coowner{background:#38bdf8;color:#082f49}.rolebadge.admin{background:#a78bfa;color:#140c2e}.rolebadge.mod{background:var(--grn);color:#052010}.av-cat-bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.av-cat-bar button{padding:5px 10px;border-radius:999px;background:var(--surf);border:1px solid var(--line);font-size:11px;font-weight:800;color:var(--mut);transition:all .14s}.av-cat-bar button:hover{border-color:var(--acc);color:var(--txt)}.av-cat-bar button.sel{background:#34d39929;border-color:#34d399;color:#6ee7b7}.avgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:8px;max-height:268px;overflow-y:auto;padding-right:3px}.avpick{padding:8px 4px 6px;border-radius:12px;background:var(--surf);border:1.5px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10px;font-weight:800;color:var(--mut);text-align:center;line-height:1.15;transition:transform .14s,border-color .14s,background .14s}.avpick:hover{transform:translateY(-2px);border-color:#38bdf899;color:var(--txt)}.avpick svg{width:46px;height:46px;border-radius:11px;display:block;box-shadow:0 4px 10px #00000052}.avpick.sel{border-color:#34d399;color:#ecfdf5;background:linear-gradient(180deg,rgba(16,185,129,.18),var(--panel));box-shadow:0 0 0 1px #34d39959}.wcard{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:10px}.wcard h3{font-size:14.5px;font-weight:800;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.wcard .bal{font-size:16px;font-weight:800;color:var(--gold)}.quickchips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.quickchips button{flex:1;min-width:58px;min-height:31px;padding:0 8px;border-radius:7px;background:var(--panel);border:1px solid var(--line);font-size:11.5px;font-weight:750;transition:border-color .14s,color .14s}.quickchips button:hover{border-color:var(--acc);color:var(--acc)}.listbox{margin-top:8px;max-height:190px;overflow:auto;display:flex;flex-direction:column;gap:6px}.lrow{display:flex;align-items:center;gap:8px;padding:9px 11px;background:var(--surf2);border:1px solid var(--line);border-radius:9px;font-size:12px;flex-wrap:wrap}.lrow .grow{flex:1;min-width:140px}.lrow .grow b{display:block;font-size:12.5px}.lrow .grow span{font-size:11px;color:var(--mut)}.stchip{padding:3px 8px;border-radius:6px;font-size:10px;font-weight:800;text-transform:uppercase}.stchip.pend{background:#f6bd4129;color:var(--gold)}.stchip.ok{background:#2bd98029;color:var(--grn)}.stchip.no{background:#f0485829;color:var(--red)}.stchip.wait{background:#4cc9ff29;color:var(--acc)}.prog{height:6px;background:var(--bg);border-radius:99px;overflow:hidden;margin-top:6px}.prog i{display:block;height:100%;background:var(--acc);transition:width .3s ease}.linkbox{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}.linkbox input,.linkbox select{flex:1;min-width:130px;min-height:38px;border-radius:8px;border:1px solid var(--bd);background:var(--surf2);color:var(--txt);padding:0 10px;font-size:12.5px}.note{margin-top:10px;padding:10px 12px;border-radius:9px;background:var(--surf2);border:1px solid var(--line);font-size:12px;color:var(--mut);line-height:1.45}.roletabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}.roletabs button{min-height:38px;border-radius:8px;background:var(--surf);border:1px solid var(--line);font-size:12px;font-weight:800;color:var(--mut);transition:all .14s}.roletabs button:hover{color:var(--txt);background:var(--panel)}.roletabs button.sel{background:var(--gold);color:#171103;border-color:transparent}.confirmbox{margin-top:10px;padding:12px;border-radius:10px;background:#f6bd411f;border:1px solid var(--gold)}.theme-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:12px}.th-opt{padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--surf);display:flex;align-items:center;gap:9px;font-weight:750;font-size:12.5px}.th-opt.sel{border-color:var(--acc);background:var(--panel)}.th-dot{width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.25);flex:none}#toasts{position:fixed;left:50%;bottom:calc(68px + var(--sab));transform:translate(-50%);z-index:270;display:flex;flex-direction:column;gap:6px;pointer-events:none;width:max-content;max-width:92vw}.toast{background:#181e36;border:1px solid var(--bd);padding:9px 15px;border-radius:10px;font-size:12.5px;font-weight:700;box-shadow:var(--shadow);display:inline-flex;align-items:center;gap:8px}.toast.ok{border-color:#2bd9808c;color:#ecfdf5}.toast.bad{border-color:#f048588c;color:#fef2f2}.navseg button.support-vib{background:#a855f72e;color:#e9d5ff;border:1px solid rgba(168,85,247,.45)}.navseg button.support-vib:hover{background:#a855f747;color:#fff}.navseg button.support-vib.sel{background:#9333ea;color:#fff;border-color:#c084fc}.snav.support-vib{background:#a855f724;border:1px solid rgba(168,85,247,.38);color:#f3e8ff;font-weight:750;margin:4px 0 6px}.snav.support-vib:hover{background:#a855f73d;color:#fff}.snav.support-vib.sel{background:#9333ea;color:#fff;border-color:#c084fc}.snav.support-vib .tag{background:#f59e0b;color:#171103}.mob-pill.support-vib{background:#a855f738;border-color:#c084fc80;color:#f3e8ff}.mob-pill.support-vib.sel{background:#9333ea;color:#fff}.sup-banner{background:#1d163b;border:1px solid rgba(192,132,252,.42);border-radius:16px;padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}.sup-banner h2{font-family:var(--disp);font-size:22px;font-weight:900;color:#fff;display:flex;align-items:center;gap:9px}.sup-banner p{font-size:13px;color:#d8b4fe;margin-top:4px;max-width:580px}.sup-grid{display:grid;grid-template-columns:1fr;gap:16px}@media(min-width:940px){.sup-grid{grid-template-columns:380px 1fr}}.sup-panel{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}.sup-panel h3{font-family:var(--disp);font-size:16px;font-weight:800;display:flex;align-items:center;justify-content:space-between}.sup-field{display:flex;flex-direction:column;gap:5px}.sup-field label{font-size:11.5px;font-weight:750;color:var(--mut)}.sup-field input,.sup-field select,.sup-field textarea{border-radius:9px;border:1px solid var(--bd);background:var(--surf2);color:var(--txt);padding:9px 11px;font-size:13px;font-family:inherit;outline:none}.sup-field input:focus,.sup-field select:focus,.sup-field textarea:focus{border-color:#c084fc}.sup-field textarea{min-height:92px;resize:vertical}.sup-cats{display:flex;gap:6px;flex-wrap:wrap}.sup-cats button{padding:6px 10px;border-radius:8px;background:var(--surf2);border:1px solid var(--line);font-size:11.5px;font-weight:750;color:var(--mut)}.sup-cats button.sel{background:#9333ea;border-color:#c084fc;color:#fff}.tkt-split{display:grid;grid-template-columns:1fr;gap:12px}@media(min-width:680px){.tkt-split{grid-template-columns:250px 1fr}}.tkt-list{display:flex;flex-direction:column;gap:7px;max-height:470px;overflow-y:auto}.tkt-card{text-align:left;padding:11px 12px;border-radius:10px;background:var(--surf2);border:1px solid var(--line);display:flex;flex-direction:column;gap:4px;transition:border-color .15s,background .15s}.tkt-card:hover{border-color:var(--bd)}.tkt-card.sel{border-color:#c084fc;background:#201a3d}.tkt-card .t-top{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:11px;font-family:var(--mono);color:var(--mut)}.tkt-card .t-subj{font-size:13px;font-weight:800;color:var(--txt);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tkt-card .t-meta{font-size:11px;color:var(--mut);display:flex;justify-content:space-between;gap:6px}.tkt-thread{background:var(--surf2);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;min-height:420px;max-height:520px}.tkt-thread-hd{padding-bottom:10px;border-bottom:1px solid var(--line);display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap}.tkt-msgs{flex:1;overflow-y:auto;padding:12px 0;display:flex;flex-direction:column;gap:9px}.tkt-msg{padding:10px 12px;border-radius:10px;background:var(--surf);border:1px solid var(--line);font-size:12.5px;line-height:1.45}.tkt-msg.staff{background:#211a3e;border-color:#c084fc73}.tkt-msg-hd{display:flex;align-items:center;gap:7px;margin-bottom:4px;font-size:11.5px}.tkt-reply-bar{display:flex;gap:7px;padding-top:10px;border-top:1px solid var(--line);flex-wrap:wrap}.tkt-reply-bar input{flex:1;min-width:160px;min-height:38px;border-radius:8px;border:1px solid var(--bd);background:var(--surf);color:var(--txt);padding:0 11px;font-size:12.5px}.cmsg{position:relative;padding:8px 10px;border-radius:10px;background:var(--surf);border:1px solid var(--line);font-size:12.5px;line-height:1.42;word-break:break-word}.cmsg .c-hd{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:3px}.c-prof-trig{display:inline-flex;align-items:center;gap:6px;padding:0;background:none;border:0;color:var(--txt);font-weight:800;font-size:12.5px;cursor:pointer}.c-prof-trig:hover .who{color:var(--acc);text-decoration:underline}.c-av-mini{width:20px;height:20px;border-radius:6px;overflow:hidden;display:inline-grid;place-items:center;flex:none;background:var(--panel)}.c-av-mini svg{width:100%;height:100%;display:block}.cmsg.pinged{background:#fbbf241c;border-color:#fbbf248c}.cmsg.pinged-me{background:#fbbf242b;border-color:#fbbf24;box-shadow:inset 3px 0 #fbbf24}.ping-tag{font-size:9.5px;font-weight:900;letter-spacing:.05em;padding:2px 6px;border-radius:5px;background:#fbbf2438;color:#fde047;text-transform:uppercase;margin-left:auto}.mention-pill{display:inline-block;padding:1px 6px;border-radius:5px;background:#4cc9ff2e;border:1px solid rgba(76,201,255,.4);color:#7dd3fc;font-weight:800;cursor:pointer;font-size:12px}.mention-pill.me{background:#fbbf2440;border-color:#fbbf24;color:#fef08a}.cmsg.welcome-banner{background:#1b2442;border:1px solid rgba(251,191,36,.5);color:#fef3c7;font-weight:700;padding:10px 12px}.cmsg.cmd-card{background:#151c36;border:1px solid rgba(76,201,255,.42);padding:11px 12px;font-size:12px}.cmsg.cmd-card h4{font-size:12.5px;font-weight:800;color:var(--acc);margin-bottom:6px;text-transform:uppercase;letter-spacing:.04em}.cmsg.cmd-card .cmd-line{display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.05)}.cmsg.cmd-card .cmd-line:last-child{border-bottom:0}.cmsg.cmd-card code{color:#fde047;font-family:var(--mono);font-size:11px;font-weight:700}.mention-pop{position:absolute;left:10px;right:10px;bottom:58px;background:#161c34;border:1px solid var(--bd);border-radius:10px;padding:5px;box-shadow:var(--shadow);z-index:35;display:flex;flex-direction:column;gap:2px;max-height:185px;overflow-y:auto}.mention-opt{display:flex;align-items:center;gap:8px;padding:6px 9px;border-radius:7px;font-size:12.5px;font-weight:750;color:var(--txt);text-align:left}.mention-opt:hover,.mention-opt.sel{background:var(--panel);color:var(--acc)}.pstat-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.pstat-box{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}.pstat-box .pk{font-size:11px;font-weight:750;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}.pstat-box .pv{font-family:var(--mono);font-size:17px;font-weight:800;color:var(--txt)}.domain-topbtn{height:38px;padding:0 10px;border-radius:10px;background:#4cc9ff1f;border:1px solid rgba(76,201,255,.42);color:#7dd3fc;font-family:var(--mono);font-size:11px;font-weight:800;display:none;align-items:center;gap:5px;white-space:nowrap;transition:background .15s,transform .12s}@media(min-width:1360px){.domain-topbtn{display:inline-flex}}.domain-topbtn:hover{background:#4cc9ff38;color:#fff;transform:translateY(-1px)}.qr-card{display:grid;grid-template-columns:148px 1fr;gap:14px;align-items:center;padding:14px;border-radius:14px;background:var(--surf);border:1px solid var(--bd);margin-top:12px}@media(max-width:540px){.qr-card{grid-template-columns:1fr;justify-items:center;text-align:center}}.qr-box{width:144px;height:144px;padding:8px;border-radius:12px;background:#fff;display:grid;place-items:center;flex:none}.qr-box svg{width:100%;height:100%;display:block}.dns-tbl{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:8px}.dns-tbl th,.dns-tbl td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left}.dns-tbl th{color:var(--mut);font-size:10.5px;text-transform:uppercase;letter-spacing:.04em}.dns-tbl code{color:#fde047;font-family:var(--mono);font-weight:700}.sqbtn.fs-on,.gv-fs-btn.fs-on{background:#4cc9ff33;border-color:var(--acc);color:var(--acc)}body.immersive-fs .sidebar{display:none!important}body.immersive-fs .chatpanel:not(.open){display:none!important}body.immersive-fs .layout{grid-template-columns:minmax(0,1fr)!important}body.immersive-fs #centerCol{max-width:1520px;margin:0 auto;width:100%}#gameView.stage-fs{position:fixed!important;inset:0!important;z-index:215!important;background:var(--bg)!important;display:flex;flex-direction:column;overflow-y:auto}#gameView.stage-fs .gv-quickstrip{display:none}#gameView.stage-fs .gv-layout{flex:1;min-height:calc(100dvh - 64px)}.copy-done{background:#2bd98038!important;border-color:#2bd980a6!important;color:#4ade80!important}.glogo-badge{width:24px;height:24px;border-radius:7px;display:inline-grid;place-items:center;flex:none;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 2px #00000059}.glogo-badge svg{width:100%;height:100%;display:block}.glogo-badge.lg{width:34px;height:34px;border-radius:9px}#sideOriginals .snav,#sideArena .snav{gap:10px;padding:7px 10px;border-radius:9px}#sideOriginals .snav:hover,#sideArena .snav:hover{background:var(--surf);transform:translate(2px)}#sideOriginals .snav.active-game,#sideArena .snav.active-game{background:#4cc9ff24;border:1px solid rgba(76,201,255,.38);color:#fff}.gv-qchip{gap:7px;padding:5px 10px 5px 6px}.gv-qchip .glogo-badge{width:21px;height:21px;border-radius:6px}.gcard-logo-row{display:flex;align-items:center;justify-content:flex-start;gap:7px;margin-bottom:3px}.gcard-logo-row .glogo-badge{width:24px;height:24px;border-radius:7px;border-color:#ffffff3d;flex-shrink:0}.gcard-cta{margin-top:6px;display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800;color:#7dd3fc;letter-spacing:.03em;opacity:.92;transition:transform .16s,color .16s}.gcard:hover .gcard-cta{color:#fde047;transform:translate(3px)}.orig-showcase{background:#151c36;border:1px solid rgba(76,201,255,.32);border-radius:16px;padding:18px 20px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.orig-showcase h2{font-family:var(--disp);font-size:21px;font-weight:900;color:#fff;margin:4px 0}.orig-showcase p{font-size:12.5px;color:#b8c4e0;max-width:560px;line-height:1.45}.spot-strip{display:flex;gap:8px;flex-wrap:wrap}.spot-chip{display:inline-flex;align-items:center;gap:8px;padding:7px 12px 7px 8px;border-radius:10px;background:var(--bg2);border:1px solid var(--bd);font-size:12px;font-weight:800;color:var(--txt);transition:transform .14s,border-color .14s}.spot-chip:hover{transform:translateY(-2px);border-color:var(--gold);color:#fff}.arena-hero-card{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(251,191,36,.38);min-height:220px;margin-bottom:16px;display:flex;align-items:flex-end;background:#0d1124}.arena-hero-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%;opacity:.78}.arena-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,#0a0e1ef0,#0a0e1ead 55%,#0a0e1e59)}.arena-hero-body{position:relative;z-index:2;padding:22px 24px;max-width:640px}.arena-hero-body h2{font-family:var(--disp);font-size:clamp(22px,3.2vw,30px);font-weight:900;color:#fff;margin-top:6px}.arena-hero-body p{font-size:13px;color:#dbeafe;line-height:1.5;margin-top:6px}.dbz-backend-card{background:var(--surf);border:1px solid var(--line);border-radius:15px;padding:15px 16px;margin-top:22px}.dbz-top-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}.dbz-status-btn{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:#10b98124;border:1px solid rgba(52,211,153,.42);color:#6ee7b7;font-size:11.5px;font-weight:800;transition:all .14s}.dbz-status-btn:hover{background:#10b9813d;color:#ecfdf5}.dbz-dot{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 8px #34d399}.dbz-feed-tabs{display:flex;gap:6px;flex-wrap:wrap}.dbz-feed-tabs button{padding:6px 12px;border-radius:9px;background:var(--panel);border:1px solid var(--line);font-size:12px;font-weight:800;color:var(--mut);transition:all .14s}.dbz-feed-tabs button:hover{color:var(--txt);border-color:var(--acc)}.dbz-feed-tabs button.sel{background:#38bdf829;border-color:var(--acc);color:#fff}.dbz-table-wrap{overflow-x:auto}.dbz-table{width:100%;border-collapse:collapse;font-size:12.5px}.dbz-table th{text-align:left;padding:8px 10px;font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);border-bottom:1px solid var(--line);white-space:nowrap}.dbz-table td{padding:9px 10px;border-bottom:1px solid rgba(148,163,184,.08);white-space:nowrap}.dbz-table tr:last-child td{border-bottom:none}.dbz-user-cell{display:inline-flex;align-items:center;gap:7px;font-weight:800;color:#fff;cursor:pointer}.dbz-user-cell svg{width:22px;height:22px;border-radius:6px;flex:none}.navseg button.rakeback-vib{background:#10b98129;color:#6ee7b7;border:1px solid rgba(52,211,153,.45)}.navseg button.rakeback-vib:hover{background:#10b98147;color:#ecfdf5}.navseg button.rakeback-vib.sel{background:#10b981;color:#042014;border-color:#6ee7b7;font-weight:900}.snav.rakeback-vib{background:#10b98124;border:1px solid rgba(52,211,153,.4);color:#6ee7b7;font-weight:800;margin:4px 0}.snav.rakeback-vib.sel{background:#10b981;color:#042014;border-color:#6ee7b7}.mob-pill.rakeback-vib{background:#10b9812e;border-color:#34d39980;color:#6ee7b7}.mob-pill.rakeback-vib.sel{background:#10b981;color:#042014}.rb-badge-cnt{display:inline-grid;place-items:center;min-width:22px;height:18px;padding:0 5px;border-radius:99px;background:#34d399;color:#042014;font-size:10px;font-weight:900;margin-left:4px}.rb-badge-cnt.ready{background:#fde047;color:#171103;box-shadow:0 0 10px #facc1573}.rb-hero-card{background:radial-gradient(circle at 86% 22%,rgba(16,185,129,.22),transparent 54%),linear-gradient(135deg,#0d1b22,#121a30);border:1.5px solid rgba(52,211,153,.48);border-radius:16px;padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:14px;box-shadow:0 12px 30px #00000052}.rb-hero-card h2{font-family:var(--disp);font-size:clamp(21px,2.8vw,27px);font-weight:900;color:#fff;margin-top:7px}.rb-hero-card p{font-size:13px;color:#cbd5e1;margin-top:5px;max-width:560px;line-height:1.48}.rb-vault-box{min-width:265px;flex:0 1 310px;background:#061412d1;border:1.5px solid rgba(52,211,153,.45);border-radius:14px;padding:15px 16px;display:flex;flex-direction:column;gap:5px;box-shadow:inset 0 1px #ffffff14}@media(max-width:600px){.rb-vault-box{min-width:0;width:100%;flex:1 1 100%}}.rb-vault-amt{font-family:var(--disp);font-size:clamp(26px,4.5vw,34px);font-weight:900;color:#fde047;letter-spacing:-.02em;text-shadow:0 2px 12px rgba(250,204,21,.28)}.rb-tier-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:10px}.rb-tier-card{background:var(--surf);border:1.5px solid var(--line);border-radius:13px;padding:14px;display:flex;flex-direction:column;gap:6px;position:relative;transition:transform .15s,border-color .15s}.rb-tier-card.unlocked-tier{border-color:#34d39952}.rb-tier-card.active-tier{background:linear-gradient(180deg,rgba(16,185,129,.16),var(--surf));border-color:#34d399;box-shadow:0 0 18px #10b98133}.rb-tier-rate{font-family:var(--disp);font-size:24px;font-weight:900;color:#34d399}.rb-log-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:9px 12px;border-radius:10px;background:var(--panel);border:1px solid var(--line);font-size:12.5px}.navseg button.rewards-vib{background:#fbbf2426;color:#fef08a;border:1px solid rgba(251,191,36,.42)}.navseg button.rewards-vib:hover{background:#fbbf2440;color:#fff}.navseg button.rewards-vib.sel{background:#eab308;color:#171103;border-color:#fde047;font-weight:900}.snav.rewards-vib{background:#fbbf2421;border:1px solid rgba(251,191,36,.38);color:#fef08a;font-weight:800;margin:4px 0}.snav.rewards-vib.sel{background:#eab308;color:#171103;border-color:#fde047}.mob-pill.rewards-vib{background:#fbbf242e;border-color:#fbbf247a;color:#fef08a}.mob-pill.rewards-vib.sel{background:#eab308;color:#171103}.rw-badge-cnt{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 5px;border-radius:99px;background:#22c55e;color:#052010;font-size:10.5px;font-weight:900;margin-left:4px}.rw-hero{background:#191f3b;border:1px solid rgba(251,191,36,.42);border-radius:16px;padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}.rw-hero h2{font-family:var(--disp);font-size:23px;font-weight:900;color:#fff;margin-top:6px}.rw-hero p{font-size:13px;color:#cbd5e1;margin-top:4px;max-width:560px;line-height:1.45}.rw-sum-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:14px}.rw-sum-card{background:var(--surf);border:1px solid var(--line);border-radius:13px;padding:13px 15px;display:flex;flex-direction:column;gap:4px}.rw-sum-card .rk{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);display:flex;justify-content:space-between;gap:6px}.rw-sum-card .rv{font-family:var(--mono);font-size:19px;font-weight:900;color:#fff}.rw-period-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}.rw-period-tabs button{min-height:44px;border-radius:11px;background:var(--surf);border:1px solid var(--line);font-weight:800;font-size:13px;color:var(--mut);display:flex;align-items:center;justify-content:center;gap:7px;transition:all .15s}.rw-period-tabs button.sel{background:#1e294f;border-color:var(--gold);color:#fde047}.rw-tier-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.rw-card,.rw-tier-card{background:var(--surf);border:1.5px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;position:relative}.rw-card.ready,.rw-tier-card.ready{border-color:#22c55e;background:#132924;box-shadow:0 0 22px #22c55e24}.rw-card.claimed,.rw-tier-card.claimed{opacity:.78;border-color:#4cc9ff52}.rw-prog-track{width:100%;height:8px;border-radius:99px;background:#080c1ad9;border:1px solid rgba(255,255,255,.07);overflow:hidden}.rw-prog-fill{height:100%;background:linear-gradient(90deg,#f59e0b,#22c55e,#4cc9ff);border-radius:99px;transition:width .35s ease}.btn.lime{background:#22c55e;color:#052e16;border:1px solid #4ade80;font-weight:900;border-radius:9px;padding:8px 12px;display:inline-flex;align-items:center;gap:6px}.btn.lime:hover{background:#4ade80;transform:translateY(-1px)}.rw-chest-ic{width:48px;height:48px;border-radius:12px;background:var(--bg2);border:1px solid var(--bd);display:grid;place-items:center;flex:none}.rw-chest-ic svg{width:34px;height:34px;display:block}.xp-explain-card{background:#151d38;border:1px solid rgba(76,201,255,.35);border-radius:12px;padding:13px 14px;margin-top:10px}.xp-explain-card h4{font-size:13px;font-weight:800;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:8px}.xp-rules-list{margin-top:8px;display:grid;gap:5px;font-size:11.5px;color:#cbd5e1;line-height:1.42}.xp-float-pill{position:fixed;z-index:260;pointer-events:none;padding:4px 9px;border-radius:99px;background:#132a23;border:1px solid #22c55e;color:#4ade80;font-family:var(--mono);font-size:11.5px;font-weight:900;animation:xpFloatUp .95s cubic-bezier(.16,1,.3,1) forwards}@keyframes xpFloatUp{0%{opacity:0;transform:translate(-50%,6px) scale(.85)}20%{opacity:1;transform:translate(-50%,-4px) scale(1)}to{opacity:0;transform:translate(-50%,-30px) scale(.95)}}.rps-arena{width:100%;max-width:740px;display:flex;flex-direction:column;gap:14px}.rps-hud{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 14px;border-radius:12px;background:var(--bg2);border:1px solid var(--line)}.rps-stage-row{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center}@media(max-width:560px){.rps-stage-row{grid-template-columns:1fr;gap:10px}.rps-clash-core{order:-1}}.rps-pedestal{background:#161d38;border:2px solid rgba(76,201,255,.38);border-radius:16px;padding:18px 14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:210px;position:relative;transition:transform .2s,border-color .2s,background .2s}.rps-pedestal.house{border-color:#f43f5e61}.rps-pedestal.win-glow{border-color:#22c55e!important;background:#122b22;box-shadow:0 0 0 3px #22c55e33}.rps-pedestal.lose-dim{opacity:.68;border-color:#f0485880}.rps-pedestal .relic-art{width:96px;height:96px;display:grid;place-items:center}.rps-pedestal .relic-art svg{width:100%;height:100%;display:block}.rps-clash-core{width:76px;height:76px;border-radius:50%;background:#1e2647;border:2px solid var(--gold);display:grid;place-items:center;font-family:var(--disp);font-weight:900;font-size:18px;color:var(--gold);margin:0 auto;box-shadow:0 8px 24px #00000073}.rps-relic-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.rps-relic-card{padding:11px 8px;border-radius:12px;background:var(--surf);border:1.5px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;transition:transform .14s,border-color .14s,background .14s}.rps-relic-card:hover{transform:translateY(-2px);border-color:var(--acc)}.rps-relic-card.sel{background:#1c264b;border-color:var(--gold);box-shadow:inset 0 0 0 1px #fbbf2459}.rps-relic-card svg{width:40px;height:40px;display:block}.rps-hist-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-height:28px}.rps-hist-chip{padding:3px 8px;border-radius:6px;font-family:var(--mono);font-size:11px;font-weight:800}.rps-hist-chip.W{background:#22c55e2e;color:#4ade80;border:1px solid rgba(34,197,94,.4)}.rps-hist-chip.T{background:#fbbf2429;color:#fde047;border:1px solid rgba(251,191,36,.38)}.rps-hist-chip.L{background:#f0485826;color:#fca5a5;border:1px solid rgba(240,72,88,.35)}.whale-rift-backdrop{position:fixed;inset:0;z-index:242;pointer-events:none;background:radial-gradient(circle at 50% 48%,#fbbf2438,#4cc9ff1f 34%,#080b18b8 78%);animation:riftFade 3.4s ease forwards}.whale-rift-backdrop.supernova{background:radial-gradient(circle at 50% 48%,#c084fc47,#4cc9ff2e 36%,#080b18c2 80%)}@keyframes riftFade{0%{opacity:0}12%{opacity:1}82%{opacity:1}to{opacity:0}}.dlive-portal.billion-vault{border:2px solid #fbbf24;background:#121833;padding:24px 30px;min-width:min(410px,90vw);box-shadow:0 24px 70px #000c,0 0 0 6px #fbbf2424}.dlive-portal.billion-vault.supernova{border-color:#c084fc;box-shadow:0 24px 70px #000000d9,0 0 0 6px #c084fc2e}@keyframes spinSlow{0%{transform:rotate(0)}to{transform:rotate(360deg)}}.rl-wrap{width:100%;max-width:940px;display:flex;flex-direction:column;gap:12px}.rl-top-bar .pill,.lh-arena .pill{white-space:normal;line-height:1.35}.rl-top-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:9px 13px;border-radius:12px;background:var(--bg2);border:1px solid var(--line)}.rl-hist{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.rl-hball{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-family:var(--mono);font-size:11px;font-weight:900;color:#fff;border:1.5px solid rgba(255,255,255,.22);box-shadow:0 2px 6px #0006}.rl-hball.G{background:#10b981;border-color:#6ee7b7}.rl-hball.R{background:#dc2626;border-color:#fca5a5}.rl-hball.B{background:#1e293b;border-color:#64748b}.rl-hball.latest{transform:scale(1.14);box-shadow:0 0 12px #fbbf24a6;border-color:#fde047}.rl-main-grid{display:grid;grid-template-columns:286px minmax(0,1fr);gap:14px;align-items:center}@media(max-width:860px){.rl-main-grid{grid-template-columns:1fr;justify-items:center}}.rl-wheel-box{position:relative;width:276px;height:276px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,#291711,#140c0a 72%,#090d1c);box-shadow:0 16px 40px #000000a6,inset 0 0 0 4px #b45309,inset 0 0 0 7px #fde047}.rl-wheel-box canvas{width:268px;height:268px;display:block;border-radius:50%}.rl-center-hub{position:absolute;width:78px;height:78px;border-radius:50%;background:radial-gradient(circle,#1e293b,#0f172a 82%);border:2.5px solid #fbbf24;box-shadow:0 6px 18px #000000bf;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;z-index:4}.rl-center-num{font-family:var(--disp);font-size:25px;font-weight:900;line-height:1;color:#fff}.rl-center-tag{font-size:9px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#fde047;margin-top:2px}.rl-pointer{position:absolute;top:-7px;left:50%;transform:translate(-50%);z-index:6;filter:drop-shadow(0 3px 6px rgba(0,0,0,.8))}.rl-felt-card{width:100%;max-width:100%;background:linear-gradient(180deg,#0f2d25,#0b221c);border:2px solid rgba(251,191,36,.42);border-radius:16px;padding:12px;box-shadow:inset 0 0 32px #00000073,0 12px 28px #0006;overflow:hidden}.rl-chip-rack{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px;padding-bottom:9px;border-bottom:1px solid rgba(255,255,255,.1)}.rl-chips{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.rl-chip{width:38px;height:38px;border-radius:50%;font-family:var(--mono);font-size:10px;font-weight:900;color:#fff;display:grid;place-items:center;border:3px dashed rgba(255,255,255,.72);box-shadow:0 4px 10px #00000073;transition:transform .14s,box-shadow .14s;cursor:pointer}.rl-chip:hover{transform:translateY(-2px) scale(1.05)}.rl-chip.sel{transform:translateY(-3px) scale(1.12);border-style:solid;border-color:#fde047;box-shadow:0 0 0 3px #fbbf2459,0 6px 14px #0009}.rl-felt-scroll{width:100%;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}.rl-felt-table{min-width:500px;display:flex;flex-direction:column;gap:5px;user-select:none}.rl-grid-top{display:grid;grid-template-columns:42px repeat(12,minmax(0,1fr)) 44px;gap:4px}.rl-zero-btn{grid-row:1 / span 3;border-radius:10px 6px 6px 10px;background:#059669;border:1.5px solid #34d399;font-family:var(--disp);font-size:17px;font-weight:900;color:#fff;display:grid;place-items:center;position:relative;cursor:pointer;transition:filter .14s,transform .12s}.rl-cell{height:38px;border-radius:6px;font-family:var(--mono);font-size:12.5px;font-weight:900;color:#fff;display:grid;place-items:center;position:relative;cursor:pointer;border:1px solid rgba(255,255,255,.18);transition:transform .1s,filter .12s,box-shadow .15s}.rl-cell:hover,.rl-zero-btn:hover,.rl-out-btn:hover{filter:brightness(1.18)}.rl-cell.R{background:#b91c1c;border-color:#fca5a561}.rl-cell.B{background:#182132;border-color:#94a3b852}.rl-cell.col-bet{background:#0f172a9e;border-color:#fbbf2459;font-size:11px;color:#fde047}.rl-dozens{display:grid;grid-template-columns:42px repeat(3,minmax(0,1fr)) 44px;gap:4px}.rl-outsides{display:grid;grid-template-columns:42px repeat(6,minmax(0,1fr)) 44px;gap:4px}.rl-out-btn{height:36px;border-radius:6px;background:#0f172a94;border:1px solid rgba(255,255,255,.2);font-size:11.5px;font-weight:800;color:#f1f5f9;display:grid;place-items:center;position:relative;cursor:pointer;transition:filter .14s,border-color .14s}.rl-out-btn.red-out{background:#b91c1cbf;border-color:#f87171}.rl-out-btn.blk-out{background:#111827d9;border-color:#94a3b8}.rl-hit-win{box-shadow:0 0 0 3px #fde047,0 0 18px #fbbf24d9!important;z-index:3;animation:rlPulse .55s ease infinite alternate}@keyframes rlPulse{0%{transform:scale(1)}to{transform:scale(1.06)}}.rl-bet-badge{position:absolute;top:-5px;right:-4px;min-width:20px;height:18px;padding:0 4px;border-radius:99px;background:#fde047;color:#0f172a;font-family:var(--mono);font-size:9.5px;font-weight:900;display:grid;place-items:center;border:1.5px solid #78350f;box-shadow:0 2px 6px #0009;pointer-events:none;z-index:2}.lh-arena{width:100%;max-width:600px;display:flex;flex-direction:column;gap:10px;position:relative}.lh-caldera{position:relative;width:100%;padding:14px 12px 16px;border-radius:18px;background:linear-gradient(180deg,#161122,#261119 52%,#3b1212 88%,#7c2d12);border:2px solid rgba(251,146,60,.45);box-shadow:inset 0 -28px 46px #f9731647,0 16px 36px #0000008c;display:grid;gap:7px;overflow:hidden}.lh-lava-river{position:absolute;left:0;right:0;bottom:0;height:28px;pointer-events:none;opacity:.85;background:repeating-linear-gradient(90deg,#ea580c,#f97316 28px,#facc15 44px,#dc2626 72px);background-size:144px 100%;animation:lavaFlow 3.2s linear infinite;filter:blur(.3px)}@keyframes lavaFlow{0%{background-position:0 0}to{background-position:144px 0}}.lh-row{position:relative;z-index:2;display:grid;grid-template-columns:56px 1fr 64px;align-items:center;gap:8px;padding:6px 8px;border-radius:12px;background:#0c1020a8;border:1px solid rgba(255,255,255,.07);transition:border-color .2s,background .2s}.lh-row.cur{background:#f9731629;border-color:#fb923c;box-shadow:0 0 18px #f9731629}.lh-row.cleared{border-color:#22c55e61;background:#102a2280}@media(max-width:480px){.lh-row{grid-template-columns:46px 1fr 52px;gap:6px;padding:5px 6px}}.lh-stone{position:relative;height:56px;border-radius:11px;background:linear-gradient(180deg,#334155,#1e293b);border:2px solid #475569;display:grid;place-items:center;cursor:pointer;overflow:visible;transition:transform .14s,border-color .14s,background .18s}.lh-row.cur .lh-stone:hover{transform:translateY(-3px);border-color:#fde047;box-shadow:0 6px 14px #fb923c47}.lh-stone:disabled{cursor:default}.lh-stone.safe-hit{background:linear-gradient(180deg,#14532d,#064e3b);border-color:#22c55e;box-shadow:0 0 16px #22c55e47}.lh-stone.lava-hit{background:radial-gradient(circle at 50% 65%,#fde047,#f97316 42%,#dc2626 78%,#7f1d1d)!important;border-color:#fde047!important;box-shadow:0 0 24px #f97316bf!important}.lh-shore{position:relative;z-index:2;margin-top:2px;padding:8px 12px;border-radius:12px;background:linear-gradient(180deg,#1e293b,#0f172a);border:1.5px solid rgba(148,163,184,.35);display:flex;align-items:center;justify-content:space-between;gap:10px}.lh-chick-idle{display:inline-grid;place-items:center;animation:chickBob .85s ease-in-out infinite alternate;transform-origin:50% 90%}@keyframes chickBob{0%{transform:translateY(0) scale(1)}to{transform:translateY(-4px) scale(1.03,.97)}}.lh-roast-bob{display:inline-grid;place-items:center;animation:roastSizzle .42s ease-in-out infinite alternate}@keyframes roastSizzle{0%{transform:translateY(1px) rotate(-3deg) scale(1)}to{transform:translateY(-3px) rotate(3deg) scale(1.05)}}.lh-jump-actor{position:absolute;z-index:30;width:54px;height:54px;pointer-events:none;transform:translate(-50%,-50%);filter:drop-shadow(0 8px 10px rgba(0,0,0,.65))}.lh-feather{position:absolute;z-index:25;width:7px;height:4px;border-radius:99px;background:#fff;pointer-events:none;opacity:.9;transition:transform .48s ease-out,opacity .48s ease-out}.lh-lava-drop{position:absolute;z-index:28;width:8px;height:8px;border-radius:50%;background:radial-gradient(circle,#fef08a,#f97316);pointer-events:none;box-shadow:0 0 8px #f97316;transition:transform .55s cubic-bezier(.18,.86,.32,1),opacity .55s ease}.referrals-vib{border-color:#38bdf859!important}.ref-badge-cnt{margin-left:5px;padding:1px 6px;border-radius:99px;background:#38bdf82e;color:#38bdf8;font-size:10px;font-weight:900;font-family:var(--mono);border:1px solid rgba(56,189,248,.35)}.ref-badge-cnt.ready{background:#22c55e;color:#052e16;border-color:#4ade80}.ref-hero-card{border-radius:16px;padding:18px 20px;background:linear-gradient(135deg,#131b38,#19254d 55%,#132f3e);border:1px solid rgba(76,201,255,.32);display:flex;flex-direction:column;gap:14px;margin-bottom:14px}.ref-kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:14px}@media(max-width:860px){.ref-kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}.ref-kpi-box{padding:13px 14px;border-radius:13px;background:var(--card);border:1px solid var(--line2);display:flex;flex-direction:column;gap:4px}.ref-kpi-box .rk-lbl{font-size:11px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}.ref-kpi-box .rk-val{font-family:var(--disp);font-size:20px;font-weight:900;color:var(--txt)}.ref-kpi-box .rk-sub{font-size:11px;color:var(--mut)}.ref-milestone-card{padding:16px 18px;border-radius:15px;background:linear-gradient(180deg,#161f3d,#11172f);border:1.5px solid rgba(250,204,21,.34);margin-bottom:14px;display:flex;flex-direction:column;gap:11px}.ref-tier-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:8px}.ref-tier-chip{padding:10px;border-radius:11px;background:#0f172aa6;border:1px solid var(--line2);display:flex;flex-direction:column;gap:3px;align-items:flex-start}.ref-tier-chip.ready{background:#16653459;border-color:#22c55e;box-shadow:0 0 14px #22c55e33}.ref-tier-chip.claimed{background:#38bdf81f;border-color:#38bdf86b}.ref-split-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:14px}@media(max-width:920px){.ref-split-grid{grid-template-columns:1fr}}.ref-top10-row{display:grid;grid-template-columns:34px 30px minmax(0,1fr) auto;align-items:center;gap:9px;padding:9px 11px;border-radius:11px;background:#0f172a85;border:1px solid var(--line);transition:border-color .15s}.ref-top10-row:hover{border-color:#4cc9ff66}.ref-rank-pill{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:900;background:#1e293b;color:#cbd5e1}.ref-rank-pill.r1{background:linear-gradient(135deg,#fde047,#d97706);color:#0f172a}.ref-rank-pill.r2{background:linear-gradient(135deg,#e2e8f0,#94a3b8);color:#0f172a}.ref-rank-pill.r3{background:linear-gradient(135deg,#fdba74,#b45309);color:#0f172a}.msg-verify-pulse{display:inline-block;width:9px;height:9px;border-radius:50%;background:#38bdf8;box-shadow:0 0 10px #38bdf8;animation:rlPulse .7s ease infinite alternate;margin-right:6px}html,body{max-width:100%;overflow-x:clip}@media(max-width:420px){.topbar{padding:0 8px;gap:6px}.brand-txt{font-size:15px}.balpill{padding:0 8px;height:36px;font-size:12px}.depbtn{padding:0 10px;height:36px;font-size:11.5px}}.cmsg.owner-msg{background:linear-gradient(135deg,#161e3af7,#0d1224fc);border:1px solid rgba(251,191,36,.42);box-shadow:inset 3px 0 #fbbf24,0 6px 18px #00000052;padding:9px 11px 10px 12px}.cmsg.owner-msg .c-hd{margin-bottom:6px;gap:5px;flex-wrap:nowrap;min-width:0}.cmsg.owner-msg .c-prof-trig{min-width:0;flex-wrap:nowrap;gap:5px;overflow:hidden}.cmsg.owner-msg .c-av-mini{width:21px;height:21px;border-radius:6px;flex:none;border:1px solid rgba(251,191,36,.65);box-shadow:0 0 10px #fbbf2438}.owner-crest-badge{display:inline-flex;align-items:center;gap:3px;flex:none;padding:2px 6px;border-radius:5px;background:linear-gradient(135deg,#fde047,#f59e0b);color:#0b0f1d;font-size:9px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;box-shadow:0 2px 8px #f59e0b52}.who.who-owner{background:linear-gradient(90deg,#fef08a,#fbbf24 52%,#7dd3fc);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.owner-verified-pill{margin-left:auto;font-size:9px;font-weight:800;letter-spacing:.05em;padding:1.5px 6px;border-radius:99px;background:#4cc9ff21;border:1px solid rgba(76,201,255,.32);color:#7dd3fc;text-transform:uppercase}.owner-msg-wrap{display:flex;align-items:flex-start}.owner-covered-box{display:inline-block;max-width:100%;min-width:34px;padding:7px 14px;border-radius:13px;background:linear-gradient(180deg,#0a0d17,#060810);border:1.5px solid rgba(110,142,196,.34);box-shadow:inset 0 1px #ffffff12,0 3px 10px #0000007a;color:#f8fafc;font-size:13px;font-weight:650;line-height:1.45;letter-spacing:.01em;word-break:break-word}.race-hero-banner{border-radius:16px;padding:20px 22px;margin-bottom:14px;background:linear-gradient(135deg,#141d3b,#1d2854 52%,#2a1f3d);border:1.5px solid rgba(251,191,36,.38);box-shadow:0 12px 30px #00000047;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}.race-timer-box{padding:11px 16px;border-radius:13px;background:#080c18c7;border:1px solid rgba(76,201,255,.38);display:flex;flex-direction:column;align-items:flex-end;gap:3px;min-width:176px}@media(max-width:640px){.race-timer-box{width:100%;align-items:flex-start}}.race-podium-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:14px}@media(max-width:820px){.race-podium-grid{grid-template-columns:1fr}}.race-podium-card{position:relative;padding:16px;border-radius:15px;background:var(--card);border:1.5px solid var(--line2);display:flex;flex-direction:column;gap:8px;overflow:hidden}.race-podium-card.p1{background:linear-gradient(180deg,#fbbf2426,#141b34f5);border-color:#fbbf249e;box-shadow:0 8px 26px #fbbf241f}.race-podium-card.p2{background:linear-gradient(180deg,#e2e8f01a,#141b34f5);border-color:#cbd5e16b}.race-podium-card.p3{background:linear-gradient(180deg,#fb923c1c,#141b34f5);border-color:#fb923c6b}.race-row{display:grid;grid-template-columns:42px 34px minmax(0,1fr) auto auto;align-items:center;gap:10px;padding:10px 13px;border-radius:11px;background:#0f172a8c;border:1px solid var(--line)}.race-row.me{border-color:#4cc9ff94;background:#4cc9ff17}@media(max-width:560px){.race-row{grid-template-columns:34px 28px minmax(0,1fr) auto;gap:8px;padding:9px 10px}.race-row .race-prize-col{grid-column:3 / 5;justify-self:end;margin-top:2px}}#ownerSecretOverlay{z-index:100020!important}#adminOverlay{z-index:100010!important}.own-sheet{max-width:740px!important;padding:22px 24px!important;background:linear-gradient(180deg,#12172b,#0d1122)!important;border:1.5px solid rgba(251,191,36,.32)!important;box-shadow:0 24px 64px #000000c7,0 0 0 1px #ffffff0a!important}.own-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.08)}.own-head-left{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.own-head-left h2{margin:0;font-size:19px;letter-spacing:-.01em}.own-head-actions{display:flex;align-items:center;gap:8px}.own-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}@media(max-width:620px){.own-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}.own-kpi{padding:10px 12px;border-radius:11px;background:#ffffff08;border:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;gap:2px}.own-kpi span{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);font-weight:700}.own-kpi b{font-family:var(--mono);font-size:15px;color:#fff}.own-tabs{display:flex;gap:6px;margin:14px 0;padding:5px;border-radius:12px;background:#080b16b8;border:1px solid rgba(255,255,255,.07);overflow-x:auto}.own-tab{flex:1;min-width:max-content;padding:9px 13px;border-radius:9px;font-size:12.5px;font-weight:800;color:#94a3b8;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:all .16s ease}.own-tab:hover{color:#f1f5f9;background:#ffffff0a}.own-tab.sel{background:linear-gradient(135deg,#2563eb,#0ea5e9);color:#fff;box-shadow:0 4px 14px #0ea5e947}.own-cnt{padding:1px 7px;border-radius:999px;font-family:var(--mono);font-size:11px;font-weight:900;background:#fbbf2438;color:#fde047}.own-tab.sel .own-cnt{background:#ffffff38;color:#fff}.own-pane{display:grid;gap:12px}.own-card{padding:15px 16px;border-radius:14px;background:#141a30b8;border:1px solid rgba(255,255,255,.08)}.own-card-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}.own-card-hd h3{margin:0;font-size:14px;font-weight:800;color:#f8fafc}.own-sub{font-size:12px;color:var(--mut);margin:0 0 10px;line-height:1.45}.own-qlist{display:grid;gap:7px;max-height:220px;overflow-y:auto}.own-qrow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 12px;border-radius:10px;background:#0a0e1cad;border:1px solid rgba(255,255,255,.07)}.own-qinfo{display:flex;flex-direction:column;gap:2px;min-width:0}.own-qinfo b{font-size:13px;color:#f8fafc}.own-qinfo span{font-size:11.5px;color:var(--mut);font-family:var(--mono);word-break:break-all}.own-qbtns{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.own-grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:620px){.own-grid2{grid-template-columns:1fr}}.live-upd-bar{position:fixed;left:50%;bottom:74px;transform:translate(-50%);z-index:99900;width:min(94vw,680px);padding:11px 16px;border-radius:14px;background:linear-gradient(135deg,#f59e0bf5,#d97706f5);color:#0f172a;border:1.5px solid #fef08a;box-shadow:0 14px 36px #0000008c;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;font-weight:800}.live-upd-timer{padding:4px 10px;border-radius:8px;background:#0f172a;color:#fde047;font-family:var(--mono);font-size:13.5px;font-weight:900;letter-spacing:.03em}.bet-upd-safe{margin:8px 0 4px;padding:9px 11px;border-radius:10px;background:#f59e0b24;border:1px solid rgba(251,191,36,.48);color:#fef08a;font-size:11.8px;font-weight:750;line-height:1.45}.plain-upd-surface{position:fixed;inset:0;z-index:99985;background:#090d1a;color:#f8fafc;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center}.plain-upd-box{max-width:460px;width:100%;display:flex;flex-direction:column;align-items:center;gap:14px}.plain-upd-pulse{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#38bdf81a;border:1px solid rgba(56,189,248,.28);font-size:12px;font-weight:800;color:#7dd3fc}.plain-upd-dot{width:8px;height:8px;border-radius:50%;background:#38bdf8;box-shadow:0 0 10px #38bdf8;animation:updPulse 1.4s infinite ease-in-out}@keyframes updPulse{0%,to{opacity:.35;transform:scale(.9)}50%{opacity:1;transform:scale(1.18)}}.own-bypass-bar{position:fixed;top:64px;left:50%;transform:translate(-50%);z-index:99910;padding:6px 14px;border-radius:999px;background:#10b9812e;border:1px solid rgba(52,211,153,.5);color:#a7f3d0;font-size:12px;font-weight:800;display:flex;align-items:center;gap:10px;backdrop-filter:blur(8px)}.vault-lobby-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;width:100%;max-width:1060px;margin-bottom:10px}.vault-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px;width:100%;max-width:1060px;max-height:62vh;overflow-y:auto;padding:4px 2px}.vault-card{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;background:linear-gradient(168deg,#1b2240,#12172d);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:12px 10px 10px;cursor:pointer;color:inherit;font-family:var(--disp);transition:transform .22s cubic-bezier(.16,1,.3,1),border-color .22s,box-shadow .22s;overflow:hidden;text-align:center}.vault-card:after{content:"";position:absolute;top:-80%;left:-70%;width:46%;height:260%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.16),transparent);transform:rotate(18deg);transition:left .7s ease;pointer-events:none}.vault-card:hover{transform:translateY(-5px) scale(1.03);border-color:var(--vh);box-shadow:0 16px 40px -12px var(--vh),0 0 0 1px var(--vh) inset}.vault-card:hover:after{left:140%}.vault-card-art{position:relative;width:88px;height:88px;animation:vaultFloat 3.6s ease-in-out infinite}.vault-card:nth-child(2n) .vault-card-art{animation-delay:-1.8s}.vault-art-svg{width:100%;height:100%;filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}@keyframes vaultFloat{0%,to{transform:translateY(0)}50%{transform:translateY(-7px)}}.vault-tier-tag{position:absolute;bottom:-4px;left:50%;transform:translate(-50%);font-size:8px;font-weight:900;letter-spacing:.12em;padding:2px 7px;border-radius:99px;border:1px solid}.vault-tier-tag.common{background:#334155;border-color:#64748b;color:#cbd5e1}.vault-tier-tag.rare{background:#0c4a6e;border-color:#38bdf8;color:#7dd3fc}.vault-tier-tag.epic{background:#4c1d95;border-color:#c084fc;color:#e9d5ff}.vault-tier-tag.mythic{background:#713f12;border-color:#fbbf24;color:#fde68a;box-shadow:0 0 12px #fbbf2466}.vault-card-name{font-size:12px;font-weight:800;margin-top:8px;min-height:30px;display:flex;align-items:center;justify-content:center}.vault-card-loot{display:flex;gap:3px;margin:4px 0 6px}.vault-card-loot i{width:10px;height:10px;border-radius:3px;transform:rotate(45deg);display:block}.vault-card-price{font-size:15px;font-weight:900;color:var(--gold);text-shadow:0 2px 8px rgba(253,224,71,.25)}.vault-filters{display:flex;gap:6px;flex-wrap:wrap}.vault-filters button{background:#1b2240;border:1px solid var(--line2);color:var(--mut);font-family:var(--mono);font-size:10px;font-weight:800;letter-spacing:.1em;padding:6px 10px;border-radius:8px;cursor:pointer;transition:all .18s}.vault-filters button.sel{color:#0b0f22;background:var(--acc);border-color:var(--acc);box-shadow:0 0 14px #4cc9ff59}.vault-open-head{display:flex;align-items:center;gap:12px;width:100%;max-width:820px}.vault-open-title{display:flex;flex-direction:column;text-align:left}.vault-open-title b{font-family:var(--disp);font-size:18px}.vault-open-title span{font-size:10.5px;color:var(--mut);font-family:var(--mono)}.vault-reel-wrap{position:relative;width:100%;max-width:820px;overflow:hidden;border-radius:16px;border:1px solid var(--line2);background:radial-gradient(120% 130% at 50% 0%,#1a2142,#0d1226 70%);padding:22px 0;box-shadow:inset 0 0 60px #0000008c}.vault-beam{position:absolute;top:0;bottom:0;left:50%;width:4px;transform:translate(-50%);background:linear-gradient(180deg,transparent,var(--acc) 18%,#fff 50%,var(--acc) 82%,transparent);box-shadow:0 0 18px 3px #4cc9ff8c;z-index:5;animation:vaultBeamPulse 1.15s ease-in-out infinite}@keyframes vaultBeamPulse{0%,to{opacity:.75}50%{opacity:1}}.vault-track{display:flex;gap:10px;padding:0 20px;will-change:transform}.vault-cell{min-width:118px;height:118px;border-radius:13px;background:#19203c;border:1.5px solid rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;transition:transform .3s,border-color .3s,box-shadow .3s}.vault-cell-name{font-size:10px;font-weight:700;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vault-cell-val{font-size:12.5px;font-weight:900}.vault-cell-won{transform:scale(1.12);border-color:#fff!important;box-shadow:0 0 34px #fde047a6,inset 0 0 24px #fde04747;z-index:2}.vault-drops{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:820px}.vault-drop{display:flex;flex-direction:column;align-items:center;gap:2px;background:#141b34;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:8px 10px;min-width:108px}.vault-drop-name{font-size:10px;font-weight:700;max-width:120px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vault-drop-val{font-size:11.5px;font-weight:900}.vault-drop-slot{font-size:8px;font-weight:900;letter-spacing:.12em;color:var(--mut)}.stage-win-card.mega .stage-win-mult{font-size:clamp(56px,8vw,92px);background:linear-gradient(180deg,#fff7ae,#facc15,#f59e0b 70%,#fde047);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 6px 22px rgba(251,191,36,.45))}@keyframes fxShake1{0%,to{transform:translate(0)}20%{transform:translate(-5px,2px)}40%{transform:translate(5px,-2px)}60%{transform:translate(-4px,-2px)}80%{transform:translate(4px,2px)}}@keyframes fxShake2{0%,to{transform:translate(0)}20%{transform:translate(-10px,4px)}40%{transform:translate(10px,-4px)}60%{transform:translate(-8px,-4px)}80%{transform:translate(8px,4px)}}@keyframes fxShake3{0%,to{transform:translate(0)}15%{transform:translate(-14px,6px) rotate(-.4deg)}30%{transform:translate(14px,-6px)}45%{transform:translate(-12px,-5px) rotate(.4deg)}60%{transform:translate(12px,5px)}75%{transform:translate(-7px,4px)}90%{transform:translate(6px,-3px)}}body.fx-shake-1{animation:fxShake1 .42s ease}body.fx-shake-2{animation:fxShake2 .45s ease}body.fx-shake-3{animation:fxShake3 .62s ease}.dc-pop{animation:dcPop .46s cubic-bezier(.16,1.6,.3,1)}@keyframes dcPop{0%{transform:scale(.6)}55%{transform:scale(1.28)}to{transform:scale(1)}}.vault-card-art{width:108px;height:108px;animation:vaultFloat 3.8s ease-in-out infinite;position:relative}.vault-art-svg{filter:drop-shadow(0 10px 18px rgba(0,0,0,.6)) drop-shadow(0 0 16px var(--vh))}.vault-card{background:radial-gradient(135% 95% at 50% -14%,color-mix(in srgb,var(--vh) 17%,#171e38),#12172d 58%);border:1px solid color-mix(in srgb,var(--vh) 34%,rgba(255,255,255,.06))}.vault-card[data-rarity=rare]{border-color:color-mix(in srgb,var(--vh) 55%,transparent)}.vault-card[data-rarity=epic]{border-color:color-mix(in srgb,var(--vh) 68%,transparent);box-shadow:0 10px 32px -14px var(--vh),inset 0 0 26px -18px var(--vh)}.vault-card[data-rarity=mythic]{border-color:#fbbf248c;box-shadow:0 0 30px -8px #fbbf2473,inset 0 0 34px #fbbf2417;animation:mythicAura 2.6s ease-in-out infinite}.vault-card[data-rarity=mythic]:hover{box-shadow:0 18px 50px -10px #fbbf2499,0 0 0 1.5px #fbbf24 inset}@keyframes mythicAura{0%,to{box-shadow:0 0 26px -10px #fbbf2466,inset 0 0 34px #fbbf2414}50%{box-shadow:0 0 44px -6px #fbbf24a6,inset 0 0 40px #fbbf2424}}.vault-tier-tag{box-shadow:0 2px 10px #0000008c,0 0 14px -4px var(--vh);font-size:8.5px}.vault-card-price{letter-spacing:.02em}html[data-theme=christmas]{--bg:#0d241c;--bg2:#123024;--surf:#173a2b;--surf2:#10281f;--panel:#1e4734;--panel2:#275542;--panel3:#336350;--line:rgba(255,255,255,.09);--bd:rgba(255,255,255,.16);--txt:#f2fbf5;--mut:#a9cfb6;--mut2:#739d84;--acc:#ff5a66;--acc-ink:#2b0508;--lime:#3ddc97;--gold:#ffc53d;--cyan:#8fd8ff;--pink:#fb8a9b;--grn:#3ddc97;--red:#ff6b6b;--topbar:#0b2018;--royal2:#ffd166;--shadow:0 16px 40px rgba(0,0,0,.55);--chess-light:#f1f5f9;--chess-dark:#334155}html[data-theme=christmas] .topbar{position:relative;padding-bottom:7px}html[data-theme=christmas] .topbar:after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;opacity:.95;background:repeating-linear-gradient(90deg,#ff5a5a 0 9px,transparent 9px 15px,#ffd23e 15px 24px,transparent 24px 30px,#38d977 30px 39px,transparent 39px 45px);filter:drop-shadow(0 0 4px rgba(255,210,62,.45));animation:lightTwinkle 1.6s ease-in-out infinite}@keyframes lightTwinkle{0%,to{opacity:.55}50%{opacity:1}}html[data-theme=christmas] .playbtn{box-shadow:0 10px 30px #ff5a6659,inset 0 1px #ffffff59;animation:noelGlow 2.4s ease-in-out infinite}@keyframes noelGlow{0%,to{box-shadow:0 10px 30px #ff5a664d,inset 0 1px #ffffff59}50%{box-shadow:0 12px 40px #ffc53d66,inset 0 1px #fff6}}html[data-theme=christmas] .gcard:hover{box-shadow:0 18px 44px -12px #ff5a6666,0 0 0 1px #ff5a6680}html[data-theme=christmas] ::-webkit-scrollbar-thumb{background:#336350}#snowCanvas{position:fixed;inset:0;z-index:30;pointer-events:none}.cb-vault-strip{display:flex;gap:8px;overflow-x:auto;padding:8px 2px 6px;scrollbar-width:thin}.cb-vault-opt{flex:0 0 auto;width:64px;display:flex;flex-direction:column;align-items:center;gap:4px;background:#141b34;border:1px solid var(--line2);border-radius:12px;padding:6px 4px;cursor:pointer;transition:all .18s}.cb-vault-opt svg{width:44px;height:44px}.cb-vault-opt span{font-size:8px;font-weight:800;color:var(--mut);max-width:60px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cb-vault-opt:hover{transform:translateY(-3px);border-color:var(--acc)}.cb-vault-opt.sel{border-color:var(--acc);background:#1b2547;box-shadow:0 0 0 1.5px var(--acc),0 6px 18px -6px var(--acc)}.cb-vault-opt.sel span{color:var(--acc)}</style>
+<link rel="preload" href="/assets/app.c78b29e26d.js" as="script">
+</head>
+<body>
+
+
+<header class="topbar">
+<div class="tb-in">
+<button class="hambtn" id="hamBtn" aria-label="Toggle sidebar" title="Menu">
+<svg class="ui-ic" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+</button>
+<nav class="navseg" aria-label="Main sections">
+<button class="sel" data-main="home">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1z"/></svg>Home
+</button>
+<button data-main="casino">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>Originals (16)
+</button>
+<button data-main="arena">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Arena
+</button>
+<button class="rakeback-vib" data-main="rakeback">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Rakeback<span class="rb-badge-cnt" id="topRbBadge">5.5%</span>
+</button>
+<button class="rewards-vib" data-main="rewards">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0z"/></svg>Daily Race<span class="rw-badge-cnt" id="topRwBadge">$10M</span>
+</button>
+<button class="referrals-vib" data-main="referrals">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>Referrals<span class="ref-badge-cnt" id="topRefBadge">$50M</span>
+</button>
+<button class="support-vib" data-main="support">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4z"/><line x1="9" y1="9" x2="9" y2="15"/></svg>Support Tickets
+</button>
+<button data-main="fair">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><path d="M12 2l7 3v6c0 5-3.5 9.3-7 11-3.5-1.7-7-6-7-11V5z"/><polyline points="9 12 11 14 15 10"/></svg>Fairness
+</button>
+</nav>
+<a class="brand" href="#" id="logoBtn" aria-label="DonutBolt Home">
+<span class="word">d<svg viewBox="0 0 56 56" aria-hidden="true">
+<circle cx="28" cy="29" r="21" fill="#d97706"/>
+<path d="M9 27 C9 15,17 9,28 9 C39 9,47 15,47 27 C47 32,43 34,40 32 C37 30,35 35,31 33 C27 31,25 35,21 32 C17 29,14 33,9 27 Z" fill="#4cc9ff"/>
+<circle cx="28" cy="29" r="8" fill="#14192e"/>
+<polygon points="32,7 22,27 29,27 25,44 38,23 30,23" fill="#fde047" stroke="#0d1124" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>nut<span class="roy">bolt</span></span>
+</a>
+<div class="tb-right">
+<button class="sqbtn" id="topSearchBtn" title="Quick Game Launcher" aria-label="Search games">
+<svg class="ui-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+</button>
+<div class="moneybar" id="moneyBarEl" title="Click balance for Ref/Promo · Click + for Wallet">
+<button class="money-bal" id="balSwitchBtn" aria-label="Open Ref/Promo">
+<span class="cur" id="balCurIcon">$</span>
+<span id="topMoneyAmt">$0</span>
+<small id="topMoneyMode">Ref/Promo ▾</small>
+</button>
+<button class="plusbtn" id="topDepositBtn" title="Open Wallet (Deposit & Withdraw)" aria-label="Open Wallet">+</button>
+</div>
+<button class="lvl-pill" id="lvlTopBtn" title="99-Level Progression & Tier System">
+<span>LVL <b class="lv-num" id="topLvlNum">1</b><span style="color:var(--mut);font-weight:700">/99</span></span>
+<span class="lv-bar"><i id="topLvlBar" style="width:8%"></i></span>
+</button>
+<button class="staff-top-btn" id="topStaffBtn" hidden title="Open Staff / Owner Panel">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><path d="M12 2l7 3v6c0 5-3.5 9.3-7 11-3.5-1.7-7-6-7-11V5z"/></svg>
+<span id="topStaffLbl">OWNER</span>
+</button>
+<button class="domain-topbtn" id="topDomainBtn" type="button" title="Open on Mobile & PC · Custom Domain Setup">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M12 3a14.5 14.5 0 0 1 0 18 14.5 14.5 0 0 1 0-18z"/></svg>
+<span id="topDomainLbl">donutbolt.com</span>
+</button>
+<button class="sqbtn" id="fsTopBtn" type="button" title="Toggle Fullscreen Mode" aria-label="Toggle Fullscreen">
+<svg class="ui-ic" viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+</button>
+<button class="sqbtn" id="themeBtn" title="Themes" aria-label="Themes">
+<svg class="ui-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18c1.7 0 3-1.3 3-3 0-.8-.3-1.5-.8-2-.5-.5-.8-1.2-.8-2 0-1.7 1.3-3 3-3h1.4A9 9 0 0 0 12 3z"/></svg>
+</button>
+<div class="accgroup">
+<button class="accbtn" id="avatarBtn" aria-label="Profile & XP Progression">
+<span class="avwrap" id="topAvWrap"></span>
+<span id="accName">Guest</span>
+<span class="rolebadge" id="accTopRole" hidden></span>
+<span class="chev">▾</span>
+</button>
+<button class="sqbtn" id="topLogoutBtn" hidden title="Log Out" aria-label="Log Out">
+<svg class="ui-ic" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+</button>
+</div>
+<button class="sqbtn" id="chatBtnTop" title="Toggle Live Chat" aria-label="Chat">
+<svg class="ui-ic" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+<span class="nbadge" id="chatBadge" hidden>0</span>
+</button>
+</div>
+</div>
+<div class="mob-strip" aria-label="Quick mobile navigation">
+<button class="mob-pill sel" data-main="home">Home</button>
+<button class="mob-pill" data-main="casino">Originals (16)</button>
+<button class="mob-pill rakeback-vib" data-main="rakeback">⚡ 5.5% Rakeback</button>
+<button class="mob-pill rewards-vib" data-main="rewards">🏆 $10M Daily Race</button>
+<button class="mob-pill referrals-vib" data-main="referrals">🎁 Referrals ($50M)</button>
+<button class="mob-pill" data-main="arena">1v1 Arena</button>
+<button class="mob-pill" onclick="toggleSiteFullscreen()">⛶ Fullscreen</button>
+<button class="mob-pill" onclick="openDomainModal()">QR / Mobile</button>
+<button class="mob-pill" onclick="openWallet('deposit')">Wallet</button>
+<button class="mob-pill support-vib" data-main="support">Tickets</button>
+</div>
+</header>
+<canvas id="trailCanvas" aria-hidden="true"></canvas>
+<div id="donutLiveLayer" aria-hidden="true"></div>
+<div id="whaleFxLayer" aria-hidden="true"></div>
+<div class="drawer-scrim" id="drawerScrim" hidden></div>
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Navigation">
+<div class="sb-mob-head">
+<b style="font-size:15px">DonutBolt</b>
+<button class="ch-mini" id="sbCloseBtn" aria-label="Close menu">Close</button>
+</div>
+<button class="snav sel" data-main="home">
+<svg class="ui-ic" viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1z"/></svg>Home
+</button>
+<button class="snav" data-main="casino">
+<svg class="ui-ic" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>Originals<span class="tag lime">16</span>
+</button>
+<button class="snav rakeback-vib" data-main="rakeback">
+<svg class="ui-ic" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Instant Rakeback<span class="tag lime" id="sideRbTag">5.5%</span>
+</button>
+<button class="snav rewards-vib" data-main="rewards">
+<svg class="ui-ic" viewBox="0 0 24 24"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0z"/></svg>24h Wager Race<span class="tag lime" id="sideRwTag">$10M</span>
+</button>
+<button class="snav referrals-vib" data-main="referrals">
+<svg class="ui-ic" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>Referrals &amp; Top 10<span class="tag lime" id="sideRefTag">$50M</span>
+</button>
+<button class="snav support-vib" data-main="support">
+<svg class="ui-ic" viewBox="0 0 24 24"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4z"/><line x1="9" y1="9" x2="9" y2="15"/></svg>Support Tickets<span class="tag" id="sideSupTag">LIVE</span>
+</button>
+<button class="snav" data-main="arena">
+<svg class="ui-ic" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>1v1 Arena<span class="tag lock" id="sideArenaTag">LOCKED</span>
+</button>
+<button class="snav" data-act="level">
+<svg class="ui-ic" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>Levels 1–99<span class="tag" id="sideLvlTag">LVL 1</span>
+</button>
+<button class="snav" data-act="fav">
+<svg class="ui-ic" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>Favorites
+</button>
+<button class="snav" data-act="recent">
+<svg class="ui-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>Recently Played
+</button>
+<button class="sdrop-btn" id="origDropBtn" aria-expanded="true">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+<span>All 16 Originals</span>
+<span class="darrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+</button>
+<div class="sdrop-list" id="sideOriginals"></div>
+<button class="sdrop-btn" id="arenaDropBtn" aria-expanded="false">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+<span>1v1 Arena</span>
+<span class="darrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+</button>
+<div class="sdrop-list closed" id="sideArena"></div>
+<div class="shd">Wallet &amp; Account</div>
+<button class="snav" data-act="deposit"><svg class="ui-ic" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="2"/><circle cx="16" cy="12.5" r="1.5"/></svg>Wallet</button>
+<button class="snav" data-act="refer"><svg class="ui-ic" viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/></svg>Ref / Promo<span class="tag">$10M</span></button>
+<button class="snav" data-act="admin" id="sideAdmin" hidden><svg class="ui-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1.02 1.51 1H21a2 2 0 1 1 0 4h-.09c-.74.03-1.25.45-1.51 1z"/></svg>Owner / Staff Panel<span class="tag" id="sideAdminBadge">OWNER</span></button>
+<button class="snav" data-act="login"><svg class="ui-ic" viewBox="0 0 24 24"><path d="M12 2l7 3v6c0 5-3.5 9.3-7 11-3.5-1.7-7-6-7-11V5z"/></svg>Verify / Switch IGN</button>
+<button class="snav" data-act="profile"><svg class="ui-ic" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Profile &amp; Avatars</button>
+<button class="snav" data-act="theme"><svg class="ui-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18c1.7 0 3-1.3 3-3 0-.8-.3-1.5-.8-2-.5-.5-.8-1.2-.8-2 0-1.7 1.3-3 3-3h1.4A9 9 0 0 0 12 3z"/></svg>Themes</button>
+<button class="snav" data-main="fair"><svg class="ui-ic" viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Fairness &amp; Seeds</button>
+</aside>
+<main id="centerCol">
+<section id="homeSection">
+<div class="castle-hero">
+<img class="hero-bg" id="heroCastleImg" alt="DonutBolt Citadel Promenade">
+<div class="hero-content">
+<span class="hero-kicker">DonutBolt Official · Live DonutSMP Release</span>
+<h1>Play <span>DonutBolt</span> Originals</h1>
+<p>Step onto the DonutSMP Royal Promenade — 16 provably fair Originals including Live Crash, Royal Wheel, Obsidian Keno, Lava Hop, Blackjack &amp; Particle Coinflip. Instant <code>/pay</code> cashier, flat <b>5.5% Instant Rakeback</b> &amp; our <b>$10M 24h Daily Wager Race</b>.</p>
+<div class="hero-btns">
+<button class="btn btn-grn" data-goto="casino">Play 16 Originals</button>
+<button class="btn btn-royal" data-goto="rewards" id="heroRaceBtn">🏆 $10M Daily Race</button>
+<button class="btn hero-glass" onclick="openWallet('deposit')">Deposit via /pay</button>
+</div>
+</div>
+</div>
+<div class="home-cards">
+<div class="hcard">
+<span class="hk">16 Provably Fair Originals</span>
+<h3>Wheel, Keno &amp; Lava Hop</h3>
+<p>Spin the 24-segment Royal Wheel up to 50×, crack amethyst gems in Obsidian Keno, or hop across bubbling lava bridges — set bet to <code>$0</code> anytime to practice free.</p>
+<div style="display:flex;gap:6px;margin-top:4px;flex-wrap:wrap">
+<button class="btn sm btn-grn" onclick="openGame('wheel')">Royal Wheel</button>
+<button class="btn sm btn-ghost" onclick="openGame('keno')">Keno</button>
+<button class="btn sm btn-ghost" onclick="openGame('lavahop')">Lava Hop</button>
+</div>
+</div>
+<div class="hcard">
+<span class="hk">Instant DonutSMP Cashier</span>
+<h3>/pay Wallet &amp; $50M Referrals</h3>
+<p>Deposit <code>$1M</code>–<code>$3B</code> automatically via <code>/pay</code> on DonutSMP, withdraw up to <code>$250M</code>, and earn <code>+$50M</code> every 10 verified referrals.</p>
+<div style="display:flex;gap:6px;margin-top:4px;flex-wrap:wrap">
+<button class="btn sm btn-royal" onclick="openWallet('deposit')">Open Wallet</button>
+<button class="btn sm btn-ghost" onclick="switchMainSection('referrals')">Referrals ($50M)</button>
+</div>
+</div>
+<div class="hcard">
+<span class="hk">5.5% Rakeback &amp; Daily Race</span>
+<h3>$10M Daily Wager Leaderboard</h3>
+<p>Earn flat <b>5.5% Instant Rakeback</b> on every wager with zero lockup, and compete in the 24h Daily Wager Race where <b>#1 wins $10,000,000</b> in site balance!</p>
+<div style="display:flex;gap:6px;margin-top:4px;flex-wrap:wrap">
+<button class="btn sm btn-grn" data-goto="rakeback">⚡ 5.5% Rakeback</button>
+<button class="btn sm btn-royal" data-goto="rewards">🏆 24h Race</button>
+</div>
+</div>
+</div>
+<div class="sec-head">
+<h2>DonutBolt Originals (16)</h2>
+<button class="morelink" data-goto="casino">View All 16 Originals →</button>
+</div>
+<div class="grid" id="homeOrigGrid"></div>
+<div class="sec-head">
+<h2>1v1 Skill Arena <span class="pill" style="color:var(--gold)">Locked</span></h2>
+<button class="morelink" data-goto="arena">Arena Vault →</button>
+</div>
+<div class="grid" id="homeArenaGrid"></div>
+<div class="dbz-backend-card" id="homeBackendWrap">
+<div class="dbz-top-row">
+<div class="dbz-feed-tabs" id="dbzFeedTabs">
+<button type="button" class="sel" data-dbztab="all">⚡ Live Platform Bets</button>
+<button type="button" data-dbztab="highrollers">🔥 High Rollers</button>
+<button type="button" data-dbztab="mine">🎯 My Verified Bets</button>
+<button type="button" data-dbztab="leaders">🏆 Top Wager Leaderboard</button>
+</div>
+<button type="button" class="dbz-status-btn" id="openBackendStatusBtn" title="Inspect Live DonutBolt Backend Telemetry">
+<span class="dbz-dot"></span>
+<span id="dbzStatusPillTxt">DonutBolt Backend · Live</span>
+</button>
+</div>
+<div class="dbz-table-wrap" id="dbzFeedTableWrap">
+<div style="padding:14px;text-align:center;color:var(--mut);font-size:12.5px">Connected to DonutBolt Live Backend — place any bet to stream SHA-256 verified rounds in real time!</div>
+</div>
+</div>
+<footer class="home-footer" aria-label="DonutBolt Footer">
+<div class="ft-cols">
+<div class="ft-col">
+<h4>Originals</h4>
+<button onclick="openGame('crash')">Live Crash</button>
+<button onclick="openGame('moles')">Moles</button>
+<button onclick="openGame('hilo')">HiLo</button>
+<button onclick="openGame('mines')">Mines</button>
+</div>
+<div class="ft-col">
+<h4>Wallet</h4>
+<button onclick="openWallet('deposit')">Deposit (1k – 3B)</button>
+<button onclick="openWallet('withdraw')">Withdraw (1k – 250M)</button>
+<button onclick="openWallet('referral')">Ref / Promo</button>
+<button onclick="openLevelModal()">Levels 1–99 Tiers</button>
+</div>
+<div class="ft-col">
+<h4>Transparency</h4>
+<button data-goto="fair">Seed Verifier</button>
+<button data-doc="math">Provably Fair &amp; VIP Ranks</button>
+<button data-doc="edges">House Edge Table</button>
+<button data-doc="support">support@donutbolt.gg</button>
+</div>
+<div class="ft-col">
+<h4>Legal</h4>
+<button data-doc="rules">Rules &amp; Withdraw Policy</button>
+<button data-doc="terms">Terms of Service</button>
+<button data-doc="responsible">Play Responsibly (18+)</button>
+</div>
+</div>
+<div class="ft-bottom">
+<span>DonutBolt — Crafted for DonutSMP players. 18+ only.</span>
+<span>v15.0 · DonutBolt Official Live Release</span>
+</div>
+<div><button class="ft-cookie" data-doc="cookies">Local storage settings</button></div>
+</footer>
+</section>
+<section id="casinoSection" hidden>
+<div class="orig-showcase">
+<div>
+<span class="hero-kicker">All 16 DonutBolt Originals · Instant Launch</span>
+<h2>Explore the Complete Originals Vault</h2>
+<p>Every real bet earns automatic VIP XP toward Level 99, flat <b>5.5% Instant Rakeback</b>, and climbs the <b>$10M 24h Daily Wager Race</b>!</p>
+</div>
+<div class="spot-strip" id="origSpotlightStrip"></div>
+</div>
+<div class="sec-head" style="margin-top:4px">
+<h2>All 16 Originals</h2>
+<span class="pill" id="gridCount">16 Originals · Smooth Launch</span>
+</div>
+<div class="menu-dock">
+<div class="searchbox">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+<input id="search" placeholder="Search 16 Originals (Crash, RPS, Wheel, Keno, Lava Hop, Blackjack…)" autocomplete="off">
+</div>
+<div class="cats" id="cats"></div>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+<section id="arenaSection" hidden>
+<div class="arena-hero-card">
+<img id="arenaHeroImg" alt="DonutSMP 1v1 Colosseum Arena">
+<div class="arena-hero-shade"></div>
+<div class="arena-hero-body">
+<span class="hero-kicker">DonutSMP Colosseum · 5 Skill Showdowns</span>
+<h2>1v1 Skill Arena Vault</h2>
+<p>Head-to-head Staunton Chess, World GeoGuesser, Royal Connect 4, Minesweeper Duel &amp; Colour Find — illustrated for DonutSMP champions.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+<button class="btn sm btn-royal" id="previewChessBtn">Preview Staunton Chess</button>
+<button class="btn sm btn-grn" data-goto="casino">Play 16 Originals</button>
+</div>
+</div>
+</div>
+<div class="arena-lock-vault" id="arenaLockBanner" style="padding:18px 20px;margin-bottom:16px">
+<div style="display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap">
+<svg class="ui-ic" viewBox="0 0 24 24" style="color:var(--gold)"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+<b style="font-size:15.5px">1v1 Matchmaking Vault is Locked</b>
+<span style="font-size:12.5px;color:var(--mut)">— Owners can toggle live 1v1 matchmaking anytime in the Owner Panel.</span>
+</div>
+</div>
+<div id="arenaLiveLobbyWrap" hidden>
+<div class="wcard" style="margin-bottom:16px">
+<div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px">
+<h3 style="font-size:15px;font-weight:800">Live 1v1 Matchmaking</h3>
+<span class="pill" id="arenaConnBadge">Unlocked by Owner</span>
+</div>
+<div class="linkbox">
+<select id="roomGameSel">
+<option value="chess">Chess (1v1)</option>
+<option value="geoguesser">GeoGuesser (1v1)</option>
+<option value="connect4">Connect 4 (1v1)</option>
+<option value="minesweeper">Minesweeper Duel (1v1)</option>
+<option value="colourfind">Colour Find (1v1)</option>
+</select>
+<input id="roomStakeIn" type="text" value="1m" placeholder="Stake (0, 500k, 1m)" style="max-width:160px">
+<button class="btn sm btn-royal" id="quickBotDuelBtn">Enter Duel</button>
+</div>
+</div>
+</div>
+<div class="sec-head"><h2>1v1 Arena Lineup (5)</h2><span class="pill" id="arenaStatePill">Locked</span></div>
+<div class="grid" id="arenaGrid"></div>
+</section>
+<section id="rewardsSection" hidden>
+<div class="race-hero-banner">
+<div style="flex:1;min-width:250px">
+<span class="hero-kicker" style="background:rgba(251,191,36,.18);border-color:rgba(251,191,36,.48);color:#fef08a">🏆 24H DAILY WAGER RACE · PAID AUTOMATICALLY IN SITE BALANCE</span>
+<h2 style="margin-top:8px;font-family:var(--disp);font-size:24px">$10,000,000 1st Place — 24h Wager Leaderboard</h2>
+<p style="margin-top:6px;color:var(--mut);max-width:650px;font-size:13px;line-height:1.5">
+Every real DonutSMP <code>$</code> wager across all 16 Originals &amp; 1v1 Arena counts automatically toward the 24-Hour Race. When the 24h timer hits zero, the Top 5 players are credited <b>directly into their DonutBolt site balance</b>:
+<b style="color:#fde047">#1 $10M</b> · <b style="color:#e2e8f0">#2 $5M</b> · <b style="color:#fdba74">#3 $2.5M</b> · <b>#4 $1.5M</b> · <b>#5 $1M</b>!
+</p>
+<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+<button class="btn btn-grn sm" data-goto="casino" type="button">Play 16 Originals →</button>
+<button class="btn btn-ghost sm" id="raceRefreshBtn" type="button">↻ Refresh Standings</button>
+</div>
+</div>
+<div class="race-timer-box">
+<span style="font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#7dd3fc">24h Race Resets &amp; Pays In</span>
+<b id="raceCountdownTxt" style="font-family:var(--mono);font-size:24px;font-weight:900;color:#fde047">23:59:59</b>
+<span id="raceIdSubTxt" style="font-size:11px;color:var(--mut)">$20,000,000 Daily Pool · Auto Site Credit</span>
+</div>
+</div>
+<div class="rw-sum-grid">
+<div class="rw-sum-card">
+<span class="rk"><span>#1 Champion Prize</span><span style="color:#fde047">SITE BALANCE</span></span>
+<b class="rv" style="color:#fde047">$10,000,000</b>
+</div>
+<div class="rw-sum-card">
+<span class="rk"><span>Your 24h Wager</span><span style="color:var(--acc)">LIVE</span></span>
+<b class="rv" id="raceMyWagerTxt">$0</b>
+</div>
+<div class="rw-sum-card">
+<span class="rk"><span>Your Current Rank</span><span style="color:#c084fc">TOP 5 PAID</span></span>
+<b class="rv" id="raceMyRankTxt">Unranked</b>
+</div>
+<div class="rw-sum-card">
+<span class="rk"><span>Projected Payout</span><span style="color:var(--grn)">AUTO CREDIT</span></span>
+<b class="rv" id="raceMyPrizeTxt" style="color:var(--grn)">$0</b>
+</div>
+</div>
+<div class="sec-head" style="margin-top:6px">
+<h2>Top 3 Podium (24h Most Wagered)</h2>
+<span class="pill" id="raceActivePlayersPill">0 Contenders</span>
+</div>
+<div class="race-podium-grid" id="racePodiumGrid"></div>
+<div class="sec-head" style="margin-top:10px">
+<h2>Live 24-Hour Wager Standings</h2>
+<span class="pill" style="border-color:rgba(251,191,36,.42);color:#fde047">Top 5 Win $20M Total</span>
+</div>
+<div class="wcard" id="raceLeaderboardList" style="display:grid;gap:8px;padding:12px">
+<div style="padding:14px;text-align:center;color:var(--mut);font-size:12.5px">Loading 24h Wager Race standings…</div>
+</div>
+<div class="sec-head" style="margin-top:16px">
+<h2>Recent 24h Race Champions</h2>
+<span class="pill">Verified Auto-Payouts</span>
+</div>
+<div class="wcard" id="raceHistoryList" style="display:grid;gap:8px;padding:12px">
+<div style="padding:12px;text-align:center;color:var(--mut);font-size:12.5px">Completed 24-hour race payouts appear here automatically when the timer finishes.</div>
+</div>
+</section>
+<section id="rakebackSection" hidden>
+<div class="rb-hero-card">
+<div style="flex:1;min-width:260px">
+<span class="hero-kicker" style="background:rgba(16,185,129,.18);border-color:rgba(52,211,153,.52);color:#6ee7b7">⚡ Official DonutBolt Rakeback · Zero Cooldown · Flat 5.5% For Everyone</span>
+<h2>Instant Rakeback Vault (<span id="rbTitleRateTxt" style="color:#34d399">5.5%</span>)</h2>
+<p>Every real DonutSMP <code>$</code> wager across all 16 Originals &amp; 1v1 Arena games credits a flat <b>5.5% Instant Rakeback</b> (of the house edge) straight into your vault — win or lose, zero lockup, claim straight to your DonutBolt balance anytime!</p>
+<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+<button class="btn btn-ghost sm" type="button" onclick="openAccount()">Cartoon Avatars &amp; VIP Profile</button>
+<button class="btn btn-ghost sm" type="button" data-goto="casino">Play 16 Originals →</button>
+</div>
+</div>
+<div class="rb-vault-box">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%">
+<span style="font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.07em;color:#a7f3d0">Ready to Claim Now</span>
+<span class="stchip ok" id="rbHeroRatePill">5.5% INSTANT</span>
+</div>
+<div class="rb-vault-amt" id="rbHeroAvailAmt">$0</div>
+<div style="font-size:11.5px;color:#94a3b8;margin-bottom:4px">100% Unlocked Site Balance · Instant Credit</div>
+<button class="btn lime" id="rbClaimNowBtn" type="button" style="width:100%;justify-content:center;padding:11px 16px;font-size:14px">
+⚡ Claim 5.5% Instant Rakeback ($0)
+</button>
+</div>
+</div>
+<div class="rw-sum-grid">
+<div class="rw-sum-card">
+<span class="rk"><span>Official Fixed Rate</span><span style="color:#34d399">ALL PLAYERS</span></span>
+<span class="rv" id="rbRateStat" style="color:#34d399">5.5%</span>
+</div>
+<div class="rw-sum-card">
+<span class="rk"><span>Available Now</span><span style="color:#fde047">INSTANT</span></span>
+<span class="rv" id="rbAvailStat">$0</span>
+</div>
+<div class="rw-sum-card">
+<span class="rk"><span>Lifetime Claimed</span><span style="color:var(--acc)">ALL-TIME</span></span>
+<span class="rv" id="rbClaimedStat" style="color:#4ade80">$0</span>
+</div>
+<div class="rw-sum-card">
+<span class="rk"><span>Total Wagered</span><span style="color:#c084fc">VOLUME</span></span>
+<span class="rv" id="rbWagerStat">$0</span>
+</div>
+</div>
+<div class="sec-head" style="margin-top:8px">
+<h2>Official 5.5% Instant Rakeback Policy</h2>
+<span class="pill" style="border-color:rgba(52,211,153,.4);color:#6ee7b7">Flat 5.5% · Zero Lockup</span>
+</div>
+<div class="rb-tier-grid" id="rbTierGrid"></div>
+<div class="sec-head" style="margin-top:16px">
+<h2>Live Instant Rakeback Activity &amp; Claims</h2>
+<span class="pill" id="rbHistoryCountPill">Real-Time Feed</span>
+</div>
+<div class="wcard" id="rbHistoryList" style="display:grid;gap:7px;padding:12px">
+<div style="padding:12px;text-align:center;color:var(--mut);font-size:12.5px">Place any real DonutSMP $ bet on Originals to watch 5.5% Instant Rakeback stream in live!</div>
+</div>
+</section>
+<section id="pfSection" hidden>
+<div class="sec-head" style="margin-top:4px">
+<h2>Seed Hash &amp; Round Verifier</h2>
+<span class="pill">SHA-256 · Client + Server Seed + Nonce</span>
+</div>
+<div class="pfgrid">
+<div class="pfcard">
+<h3>Active Seed Pair</h3>
+<p class="sub2">Every round roll is derived deterministically from <code>SHA256(serverSeed:clientSeed:nonce:game:block)</code>. Rotate your seed pair anytime to inspect the unhashed server seed.</p>
+<div class="pfrow"><label>Server Seed Hash (SHA-256)</label><input id="pfServerHash" readonly></div>
+<div class="pfrow"><label>Client Seed</label>
+<div class="linkbox" style="margin-top:0"><input id="pfClient"><button class="btn sm btn-royal" id="pfSaveClient">Save</button></div>
+</div>
+<div class="pfrow"><label>Current Nonce</label><input id="pfNonce" readonly></div>
+<div class="minirow" style="margin-top:14px"><button class="btn btn-vio wide" id="pfRotate">Rotate Seed Pair &amp; Reveal Previous</button></div>
+<p class="hint" id="pfPrevNote"></p>
+</div>
+<div class="pfcard">
+<h3>Verify Seed Roll</h3>
+<div class="pfrow"><label>Game</label><select id="pfGame"></select></div>
+<div class="pfrow"><label>Nonce</label><input id="pfVNonce" type="number" value="0" min="0"></div>
+<div class="pfrow"><label>Revealed Server Seed (64 hex)</label><input id="pfRevealed" placeholder="Rotate seed pair on the left to populate"></div>
+<div class="pfrow"><label>Commitment Hash (optional)</label><input id="pfCommit" placeholder="SHA-256 hash shown before rotation"></div>
+<div class="pfrow"><label>Client Seed</label><input id="pfVClient"></div>
+<div class="minirow" style="margin-top:14px"><button class="btn btn-grn wide" id="pfVerifyBtn">Recompute Roll</button></div>
+<div class="pfresult" id="pfResult" hidden></div>
+</div>
+</div>
+</section>
+<section id="supportSection" hidden>
+<div class="sup-banner">
+<div>
+<span class="hero-kicker" style="background:rgba(192,132,252,.2);border-color:rgba(192,132,252,.5);color:#f3e8ff">24/7 DonutBolt Support Desk</span>
+<h2 style="margin-top:8px">
+<svg class="ui-ic lg" viewBox="0 0 24 24" style="color:#c084fc"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4z"/><line x1="9" y1="9" x2="9" y2="15"/></svg>
+Ticket Support &amp; Player Help Center
+</h2>
+<p>Need help with a DonutSMP <code>/pay</code> deposit, withdrawal, $10M Referral Vault, or bug report? Open a live ticket below for direct Owner &amp; Staff assistance.</p>
+</div>
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<span class="pill" style="border-color:rgba(192,132,252,.45);color:#e9d5ff">Active Tickets: <b id="supOpenCount">0</b></span>
+<button class="btn sm btn-royal" id="supOwnerBtn" hidden onclick="openAdmin()">Owner Ticket Controls</button>
+</div>
+</div>
+<div class="sup-grid">
+<div class="sup-panel">
+<h3><span>Create New Ticket</span><span class="stchip wait">INSTANT</span></h3>
+<div class="sup-field">
+<label>Category</label>
+<div class="sup-cats" id="supCatBtns">
+<button type="button" class="sel" data-scat="Deposit / /pay">Deposit / /pay</button>
+<button type="button" data-scat="Withdrawal">Withdrawal</button>
+<button type="button" data-scat="Referral Vault">Referral Vault</button>
+<button type="button" data-scat="Bug Report">Bug Report</button>
+<button type="button" data-scat="Appeal / Other">Other</button>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+<div class="sup-field">
+<label>Priority</label>
+<select id="supPriorityIn">
+<option value="normal">Normal</option>
+<option value="high">High Priority</option>
+<option value="urgent">Urgent (Tx Issue)</option>
+</select>
+</div>
+<div class="sup-field">
+<label>Tx ID / Amount (Optional)</label>
+<input id="supTxIn" maxlength="40" placeholder="e.g. DEP-2 or 25m">
+</div>
+</div>
+<div class="sup-field">
+<label>Subject</label>
+<input id="supSubjIn" maxlength="80" placeholder="Brief summary of your issue…">
+</div>
+<div class="sup-field">
+<label>Message Details</label>
+<textarea id="supMsgIn" maxlength="700" placeholder="Describe what happened, your DonutSMP username, and any details…"></textarea>
+</div>
+<button class="btn btn-grn wide" id="supCreateBtn" type="button" style="background:#9333ea;color:#fff">Submit Support Ticket</button>
+</div>
+<div class="sup-panel">
+<h3>
+<span id="supInboxTitle">Ticket Inbox</span>
+<button class="btn sm btn-ghost" id="supRefreshBtn" type="button">Refresh</button>
+</h3>
+<div class="tkt-split">
+<div class="tkt-list" id="supTicketList"></div>
+<div class="tkt-thread" id="supThreadWrap">
+<div class="tkt-thread-hd" id="supThreadHead">
+<div>
+<b id="supActiveSubj" style="font-size:14.5px">Select a ticket</b>
+<div id="supActiveMeta" style="font-size:11.5px;color:var(--mut);margin-top:2px">—</div>
+</div>
+<span class="stchip ok" id="supActiveStatus">OPEN</span>
+</div>
+<div class="tkt-msgs" id="supThreadMsgs"></div>
+<div id="supStaffBar" hidden style="padding:8px 0;border-top:1px solid var(--line);display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+<span class="rolebadge owner">OWNER DESK</span>
+<input id="supGrantAmtIn" placeholder="+Credit $ (optional, e.g. 5m)" style="max-width:175px;min-height:32px;border-radius:7px;border:1px solid var(--bd);background:var(--surf);color:var(--txt);padding:0 8px;font-size:11.5px">
+<button class="btn sm btn-ghost" id="supMarkProgBtn" type="button" style="min-height:32px">In Progress</button>
+<button class="btn sm btn-grn" id="supMarkResBtn" type="button" style="min-height:32px">Mark Resolved</button>
+</div>
+<form class="tkt-reply-bar" id="supReplyForm">
+<input id="supReplyIn" maxlength="500" placeholder="Write a reply…" autocomplete="off">
+<button class="btn sm btn-royal" type="submit">Send Reply</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="referralsSection" hidden>
+<div class="ref-hero-card">
+<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap">
+<div>
+<span class="stchip ok" style="margin-bottom:6px;display:inline-block">REFERRAL VAULT · +$50M EVERY 10 REFERRALS</span>
+<h2 style="margin:0;font-size:22px;font-family:var(--disp)">DonutBolt Referrals &amp; Top 10 Leaderboard</h2>
+<p class="sub2" style="margin-top:4px;max-width:680px">
+Invite DonutSMP players with your personal referral link or IGN code. Earn <b>$10M Referral Vaults</b> per qualified friend PLUS an instant <b>+$50,000,000 ($50M) Claimable Bonus</b> every <b>10 verified referrals</b>!
+</p>
+</div>
+<button class="btn sm btn-ghost" id="refTabRefreshBtn" type="button">↻ Refresh Vault</button>
+</div>
+<div style="display:grid;grid-template-columns:1.35fr 1fr;gap:10px" class="ref-split-grid">
+<div>
+<div style="font-size:11px;font-weight:800;color:#7dd3fc;margin-bottom:5px;text-transform:uppercase">Your Personal Referral Link &amp; Code</div>
+<div class="cmdrow" style="margin:0">
+<code id="refTabLinkTxt" style="font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">https://donutbolt.com/?ref=spongebob.zip</code>
+<button class="copybtn" id="refTabCopyLinkBtn" type="button">Copy Link</button>
+<button class="copybtn" id="refTabCopyCodeBtn" type="button" style="background:rgba(250,204,21,.16);color:#fde047;border-color:rgba(250,204,21,.35)">Copy Code</button>
+</div>
+</div>
+<div>
+<div style="font-size:11px;font-weight:800;color:var(--mut);margin-bottom:5px;text-transform:uppercase">Were You Referred by a Friend?</div>
+<div class="linkbox" style="margin:0">
+<input id="refTabApplyCodeIn" maxlength="17" placeholder="Enter friend's IGN code…" autocomplete="off">
+<button class="btn sm btn-royal" id="refTabApplyCodeBtn" type="button">Apply Code</button>
+</div>
+</div>
+</div>
+</div>
+<div class="ref-kpi-grid">
+<div class="ref-kpi-box">
+<span class="rk-lbl">Total Verified Referrals</span>
+<b class="rk-val" id="refTabVerifiedCnt" style="color:#38bdf8">0</b>
+<span class="rk-sub" id="refTabInvitedSub">0 total invited players</span>
+</div>
+<div class="ref-kpi-box">
+<span class="rk-lbl">Referral Vault Balance</span>
+<b class="rk-val" id="refTabVaultBal" style="color:var(--grn)">$0</b>
+<span class="rk-sub" id="refTabVaultSub">$0 awaiting release · $0 released</span>
+</div>
+<div class="ref-kpi-box">
+<span class="rk-lbl">Claimable $50M Milestones</span>
+<b class="rk-val" id="refTabClaimableBonus" style="color:var(--gold)">$0</b>
+<span class="rk-sub" id="refTabClaimedTotalSub">$0 milestone bonuses claimed</span>
+</div>
+<div class="ref-kpi-box">
+<span class="rk-lbl">Next +$50M Milestone</span>
+<b class="rk-val" id="refTabNextTarget" style="color:#c084fc">0 / 10</b>
+<span class="rk-sub" id="refTabReferredBySub">Every 10 verified refs = +$50M</span>
+</div>
+</div>
+<div class="ref-milestone-card">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+<div>
+<div style="font-weight:900;font-size:15.5px;color:#fde047;font-family:var(--disp)">🏆 Milestone Rewards — Every 10 Verified Referrals = +$50,000,000 ($50M)</div>
+<div style="font-size:12px;color:var(--mut);margin-top:2px" id="refMilestoneStatusTxt">0 / 10 verified referrals toward your next +$50M bonus</div>
+</div>
+<button class="btn btn-grn" id="claimRefMilestoneBtn" type="button" disabled>Claim +$50M Milestone Bonus</button>
+</div>
+<div class="prog" style="height:9px"><i id="refMilestoneProgBar" style="width:0%"></i></div>
+<div class="ref-tier-strip" id="refMilestoneTiersGrid"></div>
+</div>
+<div class="ref-split-grid">
+<div class="wcard" style="margin:0">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px">
+<h3 style="margin:0;font-size:15.5px">👑 Top 10 Referrers Leaderboard</h3>
+<span class="stchip ok">MOST REFERRALS</span>
+</div>
+<div id="refTop10List" style="display:flex;flex-direction:column;gap:7px"></div>
+</div>
+<div class="wcard" style="margin:0">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px">
+<h3 style="margin:0;font-size:15.5px">🏦 My Referral Vaults &amp; Invites</h3>
+<span class="pill" style="font-size:11px">$10M / Qualified Vault</span>
+</div>
+<div id="refMyVaultsList" class="listbox" style="max-height:360px"></div>
+</div>
+</div>
+</section>
+</main>
+<aside class="chatpanel" id="chatPanel" aria-label="Live Chat">
+<div class="ch-top">
+<span class="ch-title">Live Chat</span>
+<span class="ch-online"><span class="dot" id="chatDot"></span><span id="liveTxt">1 online</span></span>
+<button class="ch-mini" data-doc="rules">Rules</button>
+<button class="ch-mini" id="chatCmdsBtn">/help</button>
+<button class="ch-mini" id="chatClose" style="margin-left:auto" title="Close chat">✕</button>
+</div>
+<div class="chat-msgs" id="chatMsgs" aria-live="polite"></div>
+<div class="mention-pop" id="mentionPop" hidden></div>
+<form class="chat-form" id="chatForm">
+<input id="chatInput" maxlength="280" placeholder="Chat… (@name to ping, /help, /tip)" autocomplete="off">
+<button type="submit" aria-label="Send">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+</button>
+</form>
+</aside>
+</div>
+<nav class="bnav" aria-label="Mobile navigation">
+<button class="sel" data-bnav="home">
+<span class="bnav-ic"><svg class="ui-ic" viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1z"/></svg></span>Home
+</button>
+<button data-bnav="casino">
+<span class="bnav-ic"><svg class="ui-ic" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg></span>Games
+</button>
+<button data-bnav="rakeback">
+<span class="bnav-ic"><svg class="ui-ic" viewBox="0 0 24 24" style="color:#34d399"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>Rakeback
+</button>
+<button data-bnav="rewards">
+<span class="bnav-ic"><svg class="ui-ic" viewBox="0 0 24 24" style="color:var(--gold)"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0z"/></svg></span>Race
+</button>
+<button data-bnav="referrals">
+<span class="bnav-ic"><svg class="ui-ic" viewBox="0 0 24 24" style="color:#38bdf8"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg></span>Referrals
+</button>
+<button data-bnav="support">
+<span class="bnav-ic"><svg class="ui-ic" viewBox="0 0 24 24" style="color:#c084fc"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4z"/><line x1="9" y1="9" x2="9" y2="15"/></svg></span>Support
+</button>
+<button data-bnav="chat">
+<span class="bnav-ic"><svg class="ui-ic" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><i class="nbadge" id="bnavChatBadge" hidden>0</i></span>Chat
+</button>
+</nav>
+<div id="gameView" hidden>
+<div class="gv-top">
+<button class="gv-back" id="gvBack">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>Lobby
+</button>
+<div class="gv-badge" id="gvIcon"></div>
+<div class="gv-titlewrap">
+<div style="font-weight:800;font-size:15.5px;font-family:var(--disp)" id="gvName">Game</div>
+<div style="font-size:11.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis" id="gvEdge">DonutBolt Originals</div>
+</div>
+<div class="gv-bals">
+<button class="pill" onclick="openLevelModal()" title="Automatic XP & Level Progression">
+<span>LVL</span><b id="gvLvlTxt" style="color:var(--gold)">1</b><span>/99</span>
+</button>
+<button class="pill" onclick="openWallet('deposit')" title="Open Wallet" style="border-color:rgba(76,201,255,.4)">
+<b id="gvReal" style="color:var(--acc)">$0</b> <span style="color:var(--txt);font-weight:800">+</span>
+</button>
+<button class="sqbtn gv-fs-btn" id="gvFsBtn" type="button" title="Toggle Stage Fullscreen" aria-label="Toggle Stage Fullscreen">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+</button>
+</div>
+</div>
+<div class="gv-quickstrip" id="gvQuickStrip" aria-label="Switch game"></div>
+<div class="gv-layout">
+<div class="gv-controls" id="gvControls"></div>
+<div class="gv-stage" id="gvStage"></div>
+</div>
+</div>
+<div class="overlay" id="ageOverlay" hidden role="dialog" aria-modal="true" style="z-index:220">
+<div class="sheet agewrap">
+<div class="agebadge">18+</div>
+<h2>Age Verification</h2>
+<p class="sub2">Confirm you are 18 years of age or older to enter DonutBolt.</p>
+<div class="actions" id="ageBtns">
+<button class="btn btn-royal wide" id="ageYes">I am 18 or older — Enter</button>
+<button class="btn btn-ghost wide" id="ageNo">Under 18 — Exit</button>
+</div>
+<div id="ageBlocked" hidden>
+<p class="sub2" style="margin-top:14px;color:var(--red);font-weight:750">Access restricted to users aged 18 and older.</p>
+<div class="actions"><button class="btn btn-ghost wide" id="ageBack">Back</button></div>
+</div>
+</div>
+</div>
+<div class="overlay" id="levelOverlay" hidden role="dialog" aria-modal="true">
+<div class="sheet" style="max-width:540px">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<h2>99-Level Automatic XP Progression</h2>
+<button class="ch-mini" onclick="document.getElementById('levelOverlay').hidden=true">✕</button>
+</div>
+<div class="wcard" style="margin-top:12px">
+<h3><span>Current Rank: <b id="lvlModalNum" style="color:var(--gold)">Level 1 / 99</b></span><span class="pill" id="lvlModalTier">Tier I · Rookie</span></h3>
+<div class="prog" style="height:8px;margin-top:10px"><i id="lvlModalBar" style="width:10%"></i></div>
+<div style="display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--mut);margin-top:6px;flex-wrap:wrap">
+<span id="lvlModalXpTxt">0 / 120 XP</span>
+<span id="lvlModalBiasTxt">Automatic XP on every bet</span>
+</div>
+</div>
+<div class="xp-explain-card">
+<h4><span>⚡ How XP &amp; Leveling Works</span><span class="stchip ok">AUTOMATIC</span></h4>
+<div class="xp-rules-list">
+<div>• <b>Bet to Earn XP Automatically:</b> Every DonutSMP <code>$</code> wager across all 16 Originals &amp; Arena games grants instant XP scaled by bet size (<code>+22 XP</code> base up to <code>+2,400 XP</code> per high-roller bet).</div>
+<div>• <b>Practice Mode XP:</b> Even free <code>$0</code> Demo rounds award <code>+8 XP</code> so new players start leveling right away.</div>
+<div>• <b>Wager Reward Bonus XP:</b> Claiming Daily, Weekly &amp; Monthly Wager Chests awards bonus bursts of <code>+45 XP</code> to <code>+3,600 XP</code>!</div>
+</div>
+</div>
+<div class="secttl">Prestige Rank Milestones (1 → 99)</div>
+<div class="listbox" style="max-height:205px" id="lvlTierTable">
+<div class="lrow"><div class="grow"><b>Levels 1 – 10 · Rookie</b><span>Entry DonutSMP rank &amp; live chat badge</span></div><span class="stchip ok">TIER I</span></div>
+<div class="lrow"><div class="grow"><b>Levels 11 – 19 · Challenger</b><span>Bronze Crest &amp; priority chat tag</span></div><span class="stchip wait">TIER II</span></div>
+<div class="lrow"><div class="grow"><b>Levels 20 – 39 · High Roller</b><span>Sapphire High Roller badge</span></div><span class="stchip pend">TIER III</span></div>
+<div class="lrow"><div class="grow"><b>Levels 40 – 59 · Veteran</b><span>Amethyst Veteran emblem</span></div><span class="stchip pend">TIER IV</span></div>
+<div class="lrow"><div class="grow"><b>Levels 60 – 79 · Master</b><span>Crimson Master crown</span></div><span class="stchip ok">TIER V</span></div>
+<div class="lrow"><div class="grow"><b>Levels 80 – 99 · Grandmaster 99</b><span>Golden Grandmaster 99 Prestige</span></div><span class="stchip ok">MAX 99</span></div>
+</div>
+<div class="minirow" style="margin-top:12px">
+<button class="btn sm btn-royal" type="button" onclick="document.getElementById('levelOverlay').hidden=true;switchMainSection('rewards')" style="flex:1">Open Wager Rewards</button>
+<button class="btn sm btn-grn" type="button" onclick="document.getElementById('levelOverlay').hidden=true;switchMainSection('casino')" style="flex:1">Bet &amp; Earn XP →</button>
+</div>
+</div>
+</div>
+<div class="overlay" id="verifyOverlay" hidden role="dialog" aria-modal="true">
+<div class="sheet" style="max-width:530px">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+<div>
+<h2 style="margin:0;font-size:18.5px">Verify Minecraft Account</h2>
+<div style="font-size:11.5px;color:var(--mut);margin-top:2px">DonutSMP Private <code>/msg</code> Verification · 5-Minute Secure Window</div>
+</div>
+<button class="ch-mini" onclick="closeVerify()">✕</button>
+</div>
+<div id="instantLoginPane" style="margin-top:12px">
+<div style="padding:11px 13px;border-radius:11px;background:rgba(56,189,248,.09);border:1px solid rgba(56,189,248,.3);font-size:12px;color:#e2e8f0;line-height:1.45;margin-bottom:10px">
+Enter your DonutSMP Minecraft IGN (e.g. <code>ogtts7</code>) and any random message below. Send <b><code>/msg <span class="msgTargetBotSpan">Vynn_Noir</span> &lt;your message&gt;</code></b> in-game on DonutSMP — once received, the Owner will verify your account!
+</div>
+<div class="field">
+<label>Minecraft Username (Java or <code>.Bedrock</code>)</label>
+<input id="quickIgnIn" maxlength="20" placeholder="e.g. ogtts7 or .ogtts7" autocomplete="off">
+</div>
+<div class="field" style="margin-top:9px">
+<label style="display:flex;justify-content:space-between;align-items:center">
+<span>Your Random Verification Message</span>
+<button type="button" id="regenVerifyMsgBtn" style="background:none;border:none;color:#38bdf8;font-size:11px;font-weight:800;cursor:pointer;padding:0">🎲 Randomize</button>
+</label>
+<input id="regRandomMsgIn" maxlength="64" placeholder="Type any random message (e.g. bolt-4821)" autocomplete="off">
+</div>
+<p class="hint" id="quickIgnHint" style="margin-top:6px">
+Preview: <code id="previewMsgCmdTxt">/msg Vynn_Noir bolt-4821</code>
+</p>
+<div class="actions">
+<button class="btn btn-royal wide" id="instantLoginBtn" type="button">Verify via In-Game /msg →</button>
+</div>
+</div>
+<div id="mcVerifyPane" hidden style="margin-top:12px">
+<div style="padding:13px 14px;border-radius:12px;background:rgba(16,185,129,.09);border:1px solid rgba(52,211,153,.35)">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
+<span style="font-size:12px;font-weight:800;color:#34d399"><span class="msg-verify-pulse"></span>WAITING FOR OWNER VERIFICATION</span>
+<span class="pill" style="font-family:var(--mono);font-size:11.5px;color:#fde047">Expires in <b id="pendVerifyTimer">30:00</b></span>
+</div>
+<p style="margin:8px 0 0;font-size:12.5px;color:#f1f5f9;line-height:1.5" id="pendVerifyPromptTxt">
+Send <code>/msg Vynn_Noir &lt;your message&gt;</code> in-game on DonutSMP from <b id="vIgn" style="color:#38bdf8">—</b>:
+</p>
+</div>
+<div class="bigcmd" style="margin-top:10px">
+<div class="lbl">SEND THIS EXACT COMMAND ON DONUTSMP FROM <span id="vIgnCaps" style="color:#fde047">YOUR ACCOUNT</span></div>
+<div class="cmdrow">
+<code id="cmdTxt" style="font-size:13px">/msg Vynn_Noir <b>—</b></code>
+<button class="copybtn" id="copyBtn" type="button">Copy /msg</button>
+</div>
+</div>
+<div id="pendVerifyMismatchBox" hidden style="margin-top:9px;padding:9px 11px;border-radius:10px;background:rgba(239,68,68,.14);border:1px solid rgba(248,113,113,.45);font-size:11.5px;color:#fecaca"></div>
+<div style="margin-top:9px;font-size:11.5px;color:var(--mut);line-height:1.45" id="pendVerifySubHint">
+Once <b class="msgTargetBotSpan">Vynn_Noir</b> receives your <code>/msg</code> on DonutSMP and clicks <b>Verify</b>, this screen will sign you in automatically!
+</div>
+<div class="actions" style="margin-top:12px">
+<button class="btn btn-royal wide" id="checkVerifyNowBtn" type="button">Check Verification Status Now</button>
+<button class="btn btn-ghost wide" id="backToEditIgnBtn" type="button">← Change Username or Message</button>
+</div>
+</div>
+</div>
+</div>
+<div class="overlay" id="themeOverlay" hidden role="dialog" aria-modal="true">
+<div class="sheet" style="max-width:440px">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<h2>Appearance</h2>
+<button class="ch-mini" onclick="document.getElementById('themeOverlay').hidden=true">✕</button>
+</div>
+<p class="sub2">Matte, non-glossy studio palettes.</p>
+<div class="theme-grid" id="themeGrid">
+<button class="th-opt" data-settheme="dark"><span class="th-dot" style="background:#171c34"></span>Indigo Slate</button>
+<button class="th-opt" data-settheme="light"><span class="th-dot" style="background:#eef2f9"></span>Clean Light</button>
+<button class="th-opt" data-settheme="amethyst"><span class="th-dot" style="background:#221b40"></span>Obsidian Plum</button>
+<button class="th-opt" data-settheme="rose"><span class="th-dot" style="background:#291d2f"></span>Velvet Matte</button>
+<button class="th-opt" data-settheme="emerald"><span class="th-dot" style="background:#162d29"></span>Emerald Keep</button>
+<button class="th-opt" data-settheme="christmas"><span class="th-dot" style="background:linear-gradient(135deg,#ff5a5a 0 38%,#f8fafc 38% 50%,#1e7a45 50% 100%)"></span>🎄 Frosted Noel</button>
+</div>
+</div>
+</div>
+<div class="overlay" id="accountOverlay" hidden role="dialog" aria-modal="true">
+<div class="sheet" style="max-width:520px">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+<h2 style="font-size:18px;margin:0">My Profile &amp; XP Progression</h2>
+<button class="ch-mini" onclick="closeAccount()">✕</button>
+</div>
+<div class="idrow">
+<div class="acc-avbig" id="accAvBig"></div>
+<div style="flex:1;min-width:0"><b id="accIgn" style="font-size:16px">—</b><div style="font-size:12px;color:var(--mut)" id="accMeta">—</div></div>
+<span class="rolebadge" id="accRole" hidden></span>
+</div>
+<div class="xp-explain-card">
+<h4>
+<span>LVL <b id="accLvlNum" style="color:var(--gold)">1</b>/99 · <span id="accTierLbl" style="color:#7dd3fc">Tier I · Rookie</span></span>
+<span id="accXpProgressTxt" style="font-family:var(--mono);font-size:11.5px;color:#fde047">0 / 120 XP</span>
+</h4>
+<div class="prog" style="height:7px;margin-top:8px"><i id="accXpBar" style="width:8%"></i></div>
+<div class="xp-rules-list">
+<div><b>How XP Works:</b> Your Level grows <b>automatically</b> as you bet — no manual setting needed!</div>
+<div>• Every real DonutSMP <code>$</code> bet grants <code>+22</code> to <code>+2,400 XP</code> based on wager size (<code>$0</code> Bet Demo = free practice).</div>
+<div>• Every real wager also earns flat <b>5.5% Instant Rakeback</b> &amp; climbs the <b>$10M 24h Daily Wager Race</b>!</div>
+</div>
+</div>
+<div id="ownerWebNameWrap" hidden>
+<div class="secttl">Set Your Owner Web Username (Shows <code>[OWNER] Name</code>)</div>
+<div class="linkbox">
+<input id="ownerWebNameIn" maxlength="16" placeholder="Your web username (e.g. spongebob.zip)">
+<button class="btn sm btn-royal" id="saveOwnerWebNameBtn" type="button">Set as OWNER</button>
+</div>
+</div>
+<div class="secttl" style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
+<span>Cartoon &amp; Royal Profile Avatars (24)</span>
+<span style="font-size:10.5px;color:#34d399;font-weight:800">NEW: SpongeBob &amp; Toons!</span>
+</div>
+<div class="av-cat-bar" id="avCatBar">
+<button type="button" class="sel" data-avcat="all">All (24)</button>
+<button type="button" data-avcat="toons">SpongeBob &amp; Toons</button>
+<button type="button" data-avcat="heroes">Anime &amp; Sci-Fi</button>
+<button type="button" data-avcat="royal">DonutSMP</button>
+</div>
+<div class="avgrid" id="avGrid"></div>
+<div class="secttl">Link Unique Discord ($10M Referral Vaults)</div>
+<div class="linkbox"><input class="discordInput" maxlength="40" placeholder="your.discord.name" autocomplete="off"><button class="btn btn-vio sm discordSave">Link Discord</button></div>
+<div class="secttl">Quick Actions</div>
+<div class="actions">
+<button class="btn btn-grn wide" id="accViewMyStatsBtn" type="button">View My Live Profit / Stats Card</button>
+<button class="btn lime wide" type="button" style="justify-content:center" onclick="closeAccount();switchMainSection('rakeback')">⚡ Open 5.5% Instant Rakeback Vault</button>
+<button class="btn btn-royal wide" type="button" onclick="closeAccount();switchMainSection('rewards')">🏆 Open $10M 24h Daily Wager Race</button>
+<button class="btn btn-ghost wide" onclick="closeAccount();openLoginModal()">Verify / Switch Minecraft Account</button>
+<button class="btn btn-ghost wide" id="accLogoutBtn" type="button" style="color:#fda4af;border-color:rgba(248,113,113,.35)">Log Out (balance stays saved)</button>
+<button class="btn btn-vio wide" id="accAdminBtn" hidden>Open Owner / Staff Panel</button>
+<button class="btn btn-ghost wide" id="accCloseBtn">Close</button>
+</div>
+</div>
+</div>
+<div class="overlay" id="walletOverlay" hidden role="dialog" aria-modal="true">
+<div class="sheet wal-sheet">
+<div class="wal-head">
+<div class="wal-title">
+<svg class="ui-ic lg" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M16 12h4"/><circle cx="16.5" cy="12" r="1" fill="currentColor"/></svg>
+<span>Wallet</span>
+</div>
+<div class="wal-head-right">
+<button class="wal-tx-btn" id="walTxToggleBtn" type="button">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="16" y2="12"/><line x1="4" y1="17" x2="12" y2="17"/></svg>
+<span>Transactions</span>
+</button>
+<button class="wal-close" id="walletClose" type="button" aria-label="Close">✕</button>
+</div>
+</div>
+<div class="wal-seg" id="walletHubTabs">
+<button class="sel" data-wtab="deposit" type="button">Deposit</button>
+<button data-wtab="withdraw" type="button">Withdraw</button>
+<button data-wtab="referral" type="button">Ref/Promo</button>
+</div>
+<div id="wPaneDeposit">
+<div id="depStep1">
+<div class="wal-info-acc">
+<button class="wal-info-btn" id="depHowBtn" type="button">
+<span style="display:inline-flex;align-items:center;gap:8px">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+<span>Minimum deposit is 1k ($1,000) · how it works</span>
+</span>
+<svg class="ui-ic sm" id="depHowChev" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+</button>
+<div class="wal-info-body" id="depHowBody" hidden>
+Enter how much money you want to deposit (shorthand like <code>1k</code>, <code>100k</code>, <code>1m</code>, <code>50m</code>, or <code>1b</code> works) and click <b>Start deposit</b> to get your exact DonutSMP <code id="depTargetCodeTxt">/pay Vynn_Noir</code> command. Once verified, that exact amount is added directly to your site balance!
+</div>
+</div>
+<div class="wal-lbl-row">
+<span>How much money do you want to deposit?</span>
+<span id="depParsedHint">e.g. 1k · 100k · 1m · 1b</span>
+</div>
+<div class="wal-in-box">
+<span class="wal-cur-ic">$</span>
+<input id="depAmt" type="text" value="1,000" placeholder="Enter amount (e.g. 1k, 1m, 50m)" autocomplete="off">
+</div>
+<div class="wal-presets" id="depQuick">
+<button type="button" data-amt="1,000">1k</button>
+<button type="button" data-amt="100,000">100k</button>
+<button type="button" data-amt="1,000,000">1m</button>
+<button type="button" data-amt="10,000,000">10m</button>
+<button type="button" data-amt="100,000,000">100m</button>
+<button type="button" data-amt="1,000,000,000">1b</button>
+</div>
+<div class="wal-lbl-row">
+<span>Minecraft username</span>
+<button type="button" id="depAnonToggle" style="color:#cbd5e1;font-size:12px;font-weight:700">Anonymous: off</button>
+</div>
+<div class="wal-in-box">
+<input id="depUserIn" type="text" value="Guest" maxlength="17" readonly>
+<button class="wal-lock-btn" id="depEditIgnBtn" type="button" title="Click to verify or switch Minecraft username">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+</button>
+</div>
+<div class="wal-rules">
+<div>Minimum deposit is $1,000 (1k) · Maximum per transaction is $3,000,000,000 (3B).</div>
+<div>Deposits must be wagered <b>3×</b> (3 times the deposited amount) before withdrawing.</div>
+</div>
+<button class="wal-cta" id="depStartBtn" type="button">Start deposit</button>
+</div>
+<div id="depStep2" hidden>
+<button class="wal-back-row" id="depBackStep1" type="button">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+<span>Back</span>
+</button>
+<div class="bigcmd" style="margin-top:0">
+<div class="lbl">SEND IN DONUTSMP FROM <span id="depIgnBanner">YOUR ACCOUNT</span></div>
+<div class="cmdrow"><code id="depCmdTxt">/pay Vynn_Noir <b>1000</b></code><button class="copybtn" id="depCopy" type="button">Copy</button></div>
+<p style="font-size:12px;color:#b4c0df;margin-top:8px">Send the exact <code>/pay</code> command above on DonutSMP, then click below — once verified, that exact amount will appear in your site balance!</p>
+</div>
+<div class="minirow" style="margin-top:14px">
+<button class="wal-cta" id="depPaidBtn" type="button" style="flex:1">I've Sent /pay on DonutSMP</button>
+</div>
+</div>
+</div>
+<div id="wPaneWithdraw" hidden>
+<div class="wal-info-acc">
+<div style="padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12.5px">
+<span>Available: <b id="wWallet2" style="color:#52cbff">$0</b></span>
+<span id="wdCooldownPill">Cooldown: <b style="color:var(--grn)">Ready</b></span>
+</div>
+<div class="wal-info-body">
+<div style="display:flex;justify-content:space-between;font-weight:750;color:#fff">
+<span>3× Deposit Wager Requirement</span>
+<span id="wdWagerStatusTxt" style="color:var(--grn)">Unlocked</span>
+</div>
+<div class="prog"><i id="wdWagerBar" style="width:100%"></i></div>
+<div id="wdWagerSubTxt" style="font-size:11.5px;margin-top:5px">All deposited funds have met the 3× wager rule.</div>
+</div>
+</div>
+<div class="wal-lbl-row">
+<span>How much money do you want to withdraw?</span>
+<span id="wdParsedHint">Min 1k · Max 250m</span>
+</div>
+<div class="wal-in-box">
+<span class="wal-cur-ic">$</span>
+<input id="wdAmt" type="text" value="1,000" placeholder="Enter amount (e.g. 1k, 1m, 25m)" autocomplete="off">
+</div>
+<div class="wal-presets" id="wdQuick">
+<button type="button" data-wamt="1,000">1k</button>
+<button type="button" data-wamt="1,000,000">1m</button>
+<button type="button" data-wamt="25,000,000">25m</button>
+<button type="button" data-wamt="100,000,000">100m</button>
+<button type="button" data-wamt="250,000,000">Max (250m)</button>
+</div>
+<div class="wal-lbl-row">
+<span>Payout Minecraft username</span>
+<span>No /msg needed</span>
+</div>
+<div class="wal-in-box">
+<input id="wdToIgn" type="text" value=".OGTTS7" readonly>
+<span class="wal-lock-btn"><svg class="ui-ic sm" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+</div>
+<div class="wal-rules">
+<div>Unlocks automatically once your <b>3× deposit wager</b> is completed.</div>
+<div>No in-game <code>/msg</code> required — request your withdrawal below and it will be verified &amp; paid directly to your DonutSMP account.</div>
+</div>
+<button class="wal-cta" id="wdBtn" type="button">Request withdrawal</button>
+<div class="bigcmd" id="wdCmdBox" hidden style="border-color:rgba(52,211,153,.4);background:rgba(16,185,129,.09)">
+<div class="lbl" style="color:#34d399">✅ WITHDRAWAL REQUESTED · AWAITING OWNER VERIFY</div>
+<div style="font-size:12.5px;color:#f1f5f9;margin-top:4px" id="wdCmdTxt">Your withdrawal is in the queue — no /msg needed!</div>
+</div>
+</div>
+<div id="wPaneReferral" hidden>
+<div class="wal-lbl-row">
+<span>Redeem promo code</span>
+<span>Official DonutBolt Drops</span>
+</div>
+<div class="wal-in-box" style="padding-right:6px">
+<input id="promoCodeIn" maxlength="24" placeholder="Enter official promo code" autocomplete="off" style="font-size:15px">
+<button class="btn sm btn-royal" id="promoRedeemBtn" type="button">Redeem</button>
+</div>
+<div class="wal-lbl-row">
+<span>Apply friend's referral code</span>
+<span id="refByHint">1 inviter per account</span>
+</div>
+<div class="wal-in-box" style="padding-right:6px">
+<input id="manualRefIn" maxlength="17" placeholder="Inviter username / code" autocomplete="off" style="font-size:15px">
+<button class="btn sm btn-grn" id="manualRefBtn" type="button">Apply</button>
+</div>
+<div class="wal-info-acc" style="margin-top:6px;margin-bottom:0">
+<div style="padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+<b style="font-size:13.5px">$10,000,000 Referral Vaults</b>
+<span style="font-size:11.5px;color:#52cbff">Ready: <b id="refAwaiting">0</b> · Released: <b id="refReleased">0</b></span>
+</div>
+<div class="wal-info-body">
+<div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap">
+<input id="refLink" readonly style="flex:1;min-width:160px;height:36px;border-radius:8px;background:#212744;border:1px solid rgba(255,255,255,.1);padding:0 10px;font-size:12px;color:#cbd5e1">
+<button class="btn sm btn-royal" id="refCopy" type="button">Copy Link</button>
+<button class="btn sm btn-grn" type="button" onclick="document.getElementById('walletOverlay').hidden=true;switchMainSection('referrals')">Open Referrals Tab ($50M)</button>
+</div>
+<div id="refReqs" style="display:grid;gap:5px"></div>
+</div>
+</div>
+</div>
+<div id="wPaneTransactions" hidden>
+<button class="wal-back-row" id="walTxBackBtn" type="button">
+<svg class="ui-ic sm" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+<span>Back to Wallet</span>
+</button>
+<div class="secttl" style="margin-top:2px">Recent Deposits</div>
+<div class="listbox" id="depList"></div>
+<div class="secttl">Recent Withdrawals</div>
+<div class="listbox" id="wdList"></div>
+<div class="secttl">Referral Vault Activity</div>
+<div class="listbox" id="refList"></div>
+</div>
+</div>
+</div>
+<div class="live-upd-bar" id="liveUpdateBanner" hidden>
+<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+<span>⚡ <b>DonutBolt Update Incoming!</b> Your balance is 100% safe — finish your bet &amp; refresh right after.</span>
+</div>
+<span class="live-upd-timer" id="liveUpdateTimerTxt">01:00</span>
+</div>
+<div class="own-bypass-bar" id="ownerUpdateBypassBar" hidden>
+<span>🛠️ <b id="ownerBypassStatusTxt">Update Screen Active for Players</b> (Owner View Active)</span>
+<button class="btn sm btn-grn" id="ownerQuickReopenBtn" type="button" style="padding:3px 10px;font-size:11px">Go Live Now</button>
+</div>
+<div class="plain-upd-surface" id="plainUpdateSurface" hidden>
+<div class="plain-upd-box">
+<div class="brand" id="plainUpdateLogoTap" style="cursor:pointer;transform:scale(1.18);margin-bottom:6px">
+<span class="word">d<svg viewBox="0 0 56 56" aria-hidden="true">
+<circle cx="28" cy="29" r="21" fill="#d97706"/>
+<path d="M9 27 C9 15,17 9,28 9 C39 9,47 15,47 27 C47 32,43 34,40 32 C37 30,35 35,31 33 C27 31,25 35,21 32 C17 29,14 33,9 27 Z" fill="#4cc9ff"/>
+<circle cx="28" cy="29" r="8" fill="#14192e"/>
+<polygon points="32,7 22,27 29,27 25,44 38,23 30,23" fill="#fde047" stroke="#0d1124" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>nut<span class="roy">bolt</span></span>
+</div>
+<h1 style="margin:4px 0 0;font-family:var(--disp);font-size:26px;font-weight:900;letter-spacing:-.02em;color:#fff">Pushing an update for you guys!</h1>
+<p style="margin:0;font-size:14.5px;line-height:1.6;color:#94a3b8;max-width:400px">
+Hang tight and wait for it — we're rolling out fresh improvements right now and will have DonutBolt back up ASAP.
+</p>
+<div style="padding:10px 16px;border-radius:11px;background:rgba(34,197,94,.09);border:1px solid rgba(34,197,94,.28);color:#86efac;font-size:12.5px;font-weight:750">
+🛡️ Your DonutSMP balance, rakeback &amp; progress are 100% safe.
+</div>
+<div class="plain-upd-pulse">
+<span class="plain-upd-dot"></span>
+<span>Waiting for update — will reopen automatically...</span>
+</div>
+</div>
+</div>
+<div class="overlay" id="ownerSecretOverlay" hidden role="dialog" aria-modal="true">
+<div class="sheet" style="max-width:420px;border-color:rgba(251,191,36,.35)">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+<h2 style="margin:0;display:flex;align-items:center;gap:8px;font-size:18px">👑 Owner Access</h2>
+<button class="ch-mini" id="ownerSecretClose" type="button">✕</button>
+</div>
+<p class="sub2" style="margin-top:6px">Enter your private Owner Code to unlock <b>[OWNER] spongebob.zip</b> on this browser.</p>
+<input id="ownerSecretIgnIn" type="hidden" value="spongebob.zip">
+<div class="field" style="margin-top:12px">
+<label>Private Secret Owner Code</label>
+<input id="ownerSecretKeyIn" type="password" maxlength="80" placeholder="Paste your secret Owner code..." autocomplete="off">
+</div>
+<div class="actions" style="margin-top:14px">
+<button class="btn btn-royal wide" id="ownerSecretUnlockBtn" type="button">🔓 Unlock Owner Panel</button>
+</div>
+</div>
+</div>
+<div class="overlay" id="adminOverlay" hidden role="dialog" aria-modal="true">
+<div class="sheet own-sheet">
+<div class="own-head">
+<div class="own-head-left">
+<h2 id="adminTitle">👑 Owner Control Panel</h2>
+<span class="rolebadge owner" id="adminRoleBadge">OWNER</span>
+<span style="font-size:12.5px;font-weight:800;color:#fde047" id="adminOwnerIgnLbl">spongebob.zip</span>
+</div>
+<div class="own-head-actions">
+<button class="btn sm btn-ghost" id="adminRefreshBtn" type="button" title="Refresh queues">↻ Refresh</button>
+<button class="btn sm btn-ghost" id="lockOwnerPanelBtn" type="button" title="Hide all Owner buttons on this browser">🔒 Lock &amp; Hide</button>
+<button class="ch-mini" id="adminClose" type="button">✕</button>
+</div>
+</div>
+<div class="own-kpis">
+<div class="own-kpi"><span>Online Now</span><b id="ownKpiOnline">1</b></div>
+<div class="own-kpi"><span>Verify Requests</span><b id="ownKpiVerify" style="color:#38bdf8">0</b></div>
+<div class="own-kpi"><span>Pending Cashier</span><b id="ownKpiCashier" style="color:#4ade80">0</b></div>
+<div class="own-kpi"><span>Site Status</span><b id="ownKpiStatus" style="color:#4ade80">LIVE</b></div>
+</div>
+<div class="own-tabs" id="ownerDashTabs">
+<button class="own-tab sel" type="button" data-owntab="cashier">✅ Verify &amp; Cashier <span class="own-cnt" id="ownTabCntCashier">0</span></button>
+<button class="own-tab" type="button" data-owntab="update">🚀 Site Update</button>
+<button class="own-tab" type="button" data-owntab="economy">💰 Balance &amp; Promos</button>
+<button class="own-tab" type="button" data-owntab="settings">⚙️ Settings &amp; Mod</button>
+</div>
+<div class="own-pane" id="ownPane_cashier">
+<div class="own-card">
+<div class="own-card-hd">
+<h3>📩 Incoming <code>/msg</code> Account Verifications</h3>
+<span class="pill" style="font-size:11px;color:#38bdf8">Check in-game, then click Verify</span>
+</div>
+<p class="own-sub">Players only get verified when you confirm you received their exact <code>/msg</code> on DonutSMP and click <b>Verify</b> below.</p>
+<div class="own-qlist" id="adminVerifyList"></div>
+</div>
+<div class="own-grid2">
+<div class="own-card">
+<div class="own-card-hd">
+<h3>📥 Pending Deposits</h3>
+<span style="font-size:11px;color:var(--mut)">Click <b>Verify</b> to credit site balance</span>
+</div>
+<div class="own-qlist" id="adminDepList"></div>
+</div>
+<div class="own-card">
+<div class="own-card-hd">
+<h3>📤 Pending Withdrawals</h3>
+<span style="font-size:11px;color:var(--mut)">No <code>/msg</code> needed · Click <b>Verify</b></span>
+</div>
+<div class="own-qlist" id="adminWdList"></div>
+</div>
+</div>
+<div class="own-card">
+<div class="own-card-hd">
+<h3>🎮 DonutSMP In-Game Payment &amp; <code>/msg</code> IGN (Deposits, Withdrawals &amp; Verify)</h3>
+</div>
+<div class="linkbox" style="margin:0">
+<input id="botTargetIgnIn" maxlength="20" value="Vynn_Noir" placeholder="Your DonutSMP IGN (e.g. Vynn_Noir)">
+<button class="btn sm btn-royal" id="botSaveIgnBtn" type="button">Save Payment IGN</button>
+</div>
+</div>
+</div>
+<div class="own-pane" id="ownPane_update" hidden>
+<div class="own-card" style="border-color:rgba(251,191,36,.35)">
+<div class="own-card-hd">
+<h3>🚀 Live Site Update &amp; Safe-Bet Countdown</h3>
+<span class="pill" id="ownUpdStateBadge" style="color:#4ade80">SITE IS LIVE</span>
+</div>
+<p class="own-sub">
+• <b>1-Minute Countdown:</b> Shows a live 60s countdown to all players (including right below their Bet button) telling them their balance is 100% safe and to refresh right after their bet.<br>
+• <b>On Refresh:</b> Any player who refreshes sees <b>only</b> the clean plain <i>"Pushing an update for you guys!"</i> screen until you click <b>Finish Update &amp; Reopen Site</b>.
+</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px;margin-top:12px">
+<button class="btn btn-royal" id="startUpdate60Btn" type="button">⏱️ Start 1-Min Warning (60s)</button>
+<button class="btn btn-vio" id="lockUpdateNowBtn" type="button">🔒 Show Update Screen Now</button>
+<button class="btn btn-grn" id="endUpdateLiveBtn" type="button">✅ Finish Update &amp; Reopen</button>
+</div>
+</div>
+</div>
+<div class="own-pane" id="ownPane_economy" hidden>
+<div class="own-card">
+<div class="own-card-hd">
+<h3>⚡ Credit Player Balance</h3>
+<span style="font-size:11px;color:#fde047">Instant DonutSMP $</span>
+</div>
+<div class="linkbox" style="margin-top:4px">
+<input id="ownerCreditIgnIn" maxlength="20" value="spongebob.zip" placeholder="Player IGN">
+<input id="ownerCreditAmtIn" type="text" value="50m" placeholder="Amount (e.g. 25m, 1b)">
+<button class="btn sm btn-grn" id="ownerCreditBtn" type="button">+ Credit</button>
+</div>
+<div class="quickchips" id="ownerCreditQuick" style="margin-top:8px">
+<button type="button" data-ocamt="10m">+$10M</button>
+<button type="button" data-ocamt="50m">+$50M</button>
+<button type="button" data-ocamt="250m">+$250M</button>
+<button type="button" data-ocamt="1b">+$1B</button>
+</div>
+</div>
+<div class="own-grid2">
+<div class="own-card">
+<div class="own-card-hd"><h3>🎁 Create Promo Code</h3></div>
+<div class="linkbox" style="margin-top:4px">
+<input id="newPromoCode" maxlength="20" placeholder="CODE (e.g. BOLT25M)">
+<input id="newPromoAmt" type="text" value="25m" placeholder="Amount">
+<button class="btn sm btn-grn" id="createPromoBtn" type="button">+ Create</button>
+</div>
+<div id="promoAdminList" style="margin-top:8px;font-size:11.5px;color:var(--mut)"></div>
+</div>
+<div class="own-card">
+<div class="own-card-hd">
+<h3>🏆 Race &amp; Vaults (<span id="adminFund">$100M</span>)</h3>
+</div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">
+<button class="btn sm btn-royal" id="adminSettleRaceBtn" type="button">🏆 Settle 24h Race</button>
+<button class="btn sm btn-grn" id="releaseAllBtn" type="button">Release Ready Vaults (<span id="vaultAwaitN">0</span>)</button>
+</div>
+<div class="linkbox" style="margin-top:8px">
+<input id="fundAmt" type="text" value="50m" placeholder="Fund (e.g. 50m)">
+<button class="btn sm btn-ghost" id="fundAddBtn" type="button">+ Top Up Vault</button>
+</div>
+<div class="confirmbox" id="releaseConfirmBox" hidden style="margin-top:8px">
+<b>Confirm releasing all ready $10M vaults?</b>
+<div class="minirow">
+<button class="btn sm btn-royal" id="confirmReleaseYes" type="button">Confirm</button>
+<button class="btn sm btn-ghost" id="confirmReleaseNo" type="button">Cancel</button>
+</div>
+</div>
+<div id="vaultUserList" style="display:none"></div>
+<div id="vaultList" style="display:none"></div>
+<span id="vaultUserN" hidden>0</span>
+</div>
+</div>
+</div>
+<div class="own-pane" id="ownPane_settings" hidden>
+<div class="own-grid2">
+<div class="own-card">
+<div class="own-card-hd"><h3>⚔️ 1v1 Arena &amp; Domain</h3></div>
+<button class="btn sm btn-vio wide" id="toggleArenaLockBtn" type="button" style="margin-bottom:10px">1v1 Arena is Locked (Click to Unlock)</button>
+<div class="linkbox" style="margin:0">
+<input id="ownerDomainIn" maxlength="48" value="donutbolt.com" placeholder="donutbolt.com">
+<button class="btn sm btn-royal" id="ownerDomainBtn" type="button">Save Domain</button>
+</div>
+</div>
+<div class="own-card">
+<div class="own-card-hd"><h3>🔇 Chat Mute</h3></div>
+<div class="linkbox" style="margin:0">
+<input id="muteIgnIn" maxlength="20" placeholder="Player username">
+<button class="btn sm btn-ghost" id="muteToggleBtn" type="button">Mute / Unmute</button>
+</div>
+<p class="hint" id="mutedListTxt" style="margin-top:8px"></p>
+</div>
+</div>
+<div class="own-card">
+<div class="own-card-hd">
+<h3>🔑 Secret Owner Code</h3>
+<button class="copybtn" id="copyOwnerMasterKeyBtn" type="button">Copy Secret Code</button>
+</div>
+<code id="ownerMasterKeyTxt" style="font-size:12px;color:#4ade80">DBZ-MASTER-••••••••</code>
+</div>
+</div>
+</div>
+</div>
+<div class="overlay" id="docOverlay" hidden role="dialog" aria-modal="true">
+<div class="sheet" style="max-width:540px">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<h2 id="docTitle">Info</h2>
+<button class="ch-mini" onclick="document.getElementById('docOverlay').hidden=true">✕</button>
+</div>
+<div id="docBody" style="margin-top:12px;font-size:13px;line-height:1.65;color:var(--mut)"></div>
+</div>
+</div>
+<div class="overlay" id="playerProfileOverlay" hidden role="dialog" aria-modal="true">
+<div class="sheet" style="max-width:480px">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+<div style="display:flex;align-items:center;gap:12px">
+<div class="acc-avbig" id="ppAvatar"></div>
+<div>
+<div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap">
+<b id="ppIgn" style="font-family:var(--disp);font-size:18px">—</b>
+<span class="rolebadge" id="ppRole" hidden></span>
+<span class="pill" id="ppLevel" style="font-size:11px;padding:2px 7px">LVL 1</span>
+</div>
+<div id="ppJoinedTxt" style="font-size:11.5px;color:var(--mut);margin-top:2px">DonutBolt Live Member</div>
+</div>
+</div>
+<button class="ch-mini" onclick="document.getElementById('playerProfileOverlay').hidden=true">✕</button>
+</div>
+<div class="pstat-grid">
+<div class="pstat-box">
+<span class="pk">Live Profit / Loss</span>
+<b class="pv" id="ppProfit" style="color:var(--grn)">+$0</b>
+</div>
+<div class="pstat-box">
+<span class="pk">Total Wagered</span>
+<b class="pv" id="ppWagered">$0</b>
+</div>
+<div class="pstat-box">
+<span class="pk">Highest Balance</span>
+<b class="pv" id="ppPeakBal" style="color:var(--gold)">$0</b>
+</div>
+<div class="pstat-box">
+<span class="pk">Favourite Game</span>
+<b class="pv" id="ppFavGame" style="font-family:var(--disp);font-size:15px;color:var(--acc)">Coinflip</b>
+</div>
+</div>
+<div class="xp-explain-card" style="margin-top:12px">
+<h4>
+<span id="ppTierTxt" style="color:#7dd3fc">VIP Prestige</span>
+<span id="ppXpTxt" style="font-family:var(--mono);font-size:11.5px;color:#fde047">0 / 120 XP</span>
+</h4>
+<div class="prog" style="height:6px;margin-top:6px"><i id="ppXpBar" style="width:10%"></i></div>
+<div style="font-size:11px;color:var(--mut);margin-top:5px">XP grows automatically from every DonutSMP wager &amp; claimed Wager Chests (LVL 1–99).</div>
+</div>
+<div class="minirow" style="margin-top:14px">
+<button class="btn sm btn-royal" id="ppPingBtn" type="button" style="flex:1">@Ping in Chat</button>
+<button class="btn sm btn-grn" id="ppTipBtn" type="button" style="flex:1">Send /tip</button>
+</div>
+</div>
+</div>
+<div class="overlay" id="domainOverlay" hidden role="dialog" aria-modal="true">
+<div class="sheet" style="max-width:590px">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+<div style="display:flex;align-items:center;gap:10px">
+<span class="gv-badge" style="color:#4cc9ff">
+<svg class="ui-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M12 3a14.5 14.5 0 0 1 0 18 14.5 14.5 0 0 1 0-18z"/></svg>
+</span>
+<div>
+<h2 style="font-size:18px;margin:0">Domain &amp; Mobile / PC Browser Access</h2>
+<div style="font-size:12px;color:var(--mut)">Open DonutBolt in any iOS, Android, or Desktop browser</div>
+</div>
+</div>
+<button class="ch-mini" onclick="document.getElementById('domainOverlay').hidden=true">✕</button>
+</div>
+<div class="qr-card">
+<div class="qr-box" id="domainQrBox" aria-label="Scan with Phone Camera"></div>
+<div style="width:100%;min-width:0">
+<span class="stchip ok" style="margin-bottom:6px;display:inline-block">EXTERNAL BROWSER READY · MOBILE &amp; PC</span>
+<div style="font-size:12.5px;color:#e2e8f0;line-height:1.45;margin-bottom:8px">
+Use this <b>Direct Public HTTPS Link</b> (never blocked by Arena iframe rules) to open DonutBolt in <b>Chrome, Safari, Edge, Brave, or Phone</b>:
+</div>
+<div class="cmdrow" style="margin:0">
+<code id="liveBrowserUrlTxt" style="font-size:11.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">https://donutbolt.com</code>
+<button class="copybtn" id="copyLiveUrlBtn" type="button">Copy Link</button>
+</div>
+<div class="minirow" style="margin-top:8px;flex-wrap:wrap;gap:6px">
+<a class="btn sm btn-royal" id="openNewTabLink" href="/" target="_blank" rel="noopener noreferrer" style="flex:1;min-width:150px;text-align:center;text-decoration:none;display:inline-grid;place-items:center">Open in External Browser ↗</a>
+<button class="btn sm btn-ghost" id="nativeShareUrlBtn" type="button" style="flex:1;min-width:120px">Share to Phone</button>
+<button class="btn sm btn-grn" id="downloadStandaloneBtn" type="button" style="flex:1 1 100%" onclick="window.downloadStandaloneApp && window.downloadStandaloneApp()">⬇ Download Standalone HTML (Offline / Local Browser)</button>
+</div>
+</div>
+</div>
+<div class="secttl" style="margin-top:14px">Brand Domain Name (Updates Referral Links &amp; Bot Webhook)</div>
+<div class="linkbox">
+<input id="customDomainIn" maxlength="64" value="donutbolt.com" placeholder="donutbolt.com or donutbolt.gg">
+<button class="btn sm btn-grn" id="saveCustomDomainBtn" type="button">Save Domain</button>
+</div>
+<div class="wcard" style="margin-top:12px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+<h3 style="margin:0;font-size:14px">Connect Real <code id="dnsDomainTitle" style="color:#4cc9ff">donutbolt.com</code> (24/7 Worldwide)</h3>
+<span class="stchip wait">READY TO DEPLOY</span>
+</div>
+<p class="sub2" style="margin-top:5px">
+All cloud config files (<code>package.json</code>, <code>render.yaml</code>, <code>railway.json</code>, <code>fly.toml</code>, <code>Caddyfile</code>, <code>Dockerfile</code>) are pre-built in your workspace:
+</p>
+<div style="font-size:12px;color:#cbd5e1;line-height:1.55;margin-top:8px;display:grid;gap:5px">
+<div><b>1. Free Instant Subdomain ($0):</b> Deploy to <b>Render</b> or <b>Railway</b> with 1 click to get <code>https://donutbolt.onrender.com</code> or <code>https://donutbolt.up.railway.app</code> 24/7 for free.</div>
+<div><b>2. Custom <code>.com</code> / <code>.gg</code> Domain:</b> Register <code id="dnsDomainInline">donutbolt.com</code> on Cloudflare / Namecheap / Porkbun, add it in Render/Railway → Custom Domains, and point DNS:</div>
+</div>
+<table class="dns-tbl">
+<thead><tr><th>Type</th><th>Host</th><th>Value / Target</th><th>SSL</th></tr></thead>
+<tbody>
+<tr><td><code>A</code></td><td><code>@</code></td><td><code>216.24.57.1</code> <span style="color:var(--mut)">(Host IP)</span></td><td>Auto HTTPS</td></tr>
+<tr><td><code>CNAME</code></td><td><code>www</code></td><td><code id="dnsCnameTarget">donutbolt.onrender.com</code></td><td>Auto HTTPS</td></tr>
+</tbody>
+</table>
+<div style="font-size:11px;color:var(--mut);margin-top:7px">
+📱 <b>Mobile App Tip:</b> On iPhone Safari tap <b>Share → Add to Home Screen</b> (or Android Chrome <b>Install App</b>) to launch DonutBolt fullscreen!
+</div>
+</div>
+</div>
+</div>
+<div class="overlay" id="backendStatusOverlay" hidden role="dialog" aria-modal="true">
+<div class="sheet" style="max-width:600px">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+<div style="display:flex;align-items:center;gap:9px">
+<span class="dbz-dot"></span>
+<div>
+<h2 style="font-size:18px;margin:0">DonutBolt Backend Engine</h2>
+<div style="font-size:12px;color:var(--mut)">Server-Authoritative API, Provably Fair SHA-256, SSE &amp; Atomic Ledger</div>
+</div>
+</div>
+<button class="ch-mini" onclick="document.getElementById('backendStatusOverlay').hidden=true">✕</button>
+</div>
+<div id="backendStatusBody" style="margin-top:12px;display:grid;gap:10px"></div>
+<div class="actions" style="margin-top:12px">
+<button class="btn sm btn-royal" type="button" onclick="window.refreshBackendTelemetryModal()">Refresh Telemetry</button>
+<button class="btn sm btn-ghost" type="button" onclick="document.getElementById('backendStatusOverlay').hidden=true;switchMainSection('fair')">Open Seed Verifier</button>
+</div>
+</div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+
+<script src="/assets/app.c78b29e26d.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: donutbolt
+    runtime: node
+    plan: free
+    buildCommand: echo "DonutBolt — zero-dependency backend, nothing to build"
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PUBLIC_DOMAIN
+        value: donutbolt.com
+      # Web owner for chat/[OWNER] is spongebob.zip and in-game payments go to Vynn_Noir
+      # (both are already the built-in defaults in backend/config.js — do NOT override OWNER_IGN here)
